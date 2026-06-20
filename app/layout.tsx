@@ -20,9 +20,13 @@ const inter = Inter({
 });
 
 const personName = siteConfig.brand.person_name_short;
+const siteUrl = siteConfig.brand.site_url;
 const defaultTitle = `Репетитор по математике онлайн - ЕГЭ, ОГЭ | ${personName}`;
 const defaultDescription =
   "Онлайн-репетитор по математике. Подготовка к ЕГЭ профиль и база, ОГЭ. Действующий эксперт ЕГЭ, призёр Всероссийской олимпиады. Мини-группы и индивидуально.";
+
+const yandexToken = siteConfig.search_engines.yandex_verification;
+const googleToken = siteConfig.search_engines.google_verification;
 
 export const metadata: Metadata = {
   title: {
@@ -30,34 +34,18 @@ export const metadata: Metadata = {
     default: defaultTitle,
   },
   description: defaultDescription,
-  metadataBase: siteConfig.brand.site_url
-    ? new URL(siteConfig.brand.site_url)
-    : undefined,
+  ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   openGraph: {
     type: "website",
     locale: "ru_RU",
     siteName: `${personName} - репетитор по математике`,
     title: defaultTitle,
     description: defaultDescription,
-    images: [
-      {
-        url: siteConfig.images.og_default,
-        width: 1200,
-        height: 630,
-        alt: `${personName} - репетитор по математике`,
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: defaultTitle,
     description: defaultDescription,
-    images: [
-      {
-        url: siteConfig.images.twitter_default,
-        alt: `${personName} - репетитор по математике`,
-      },
-    ],
   },
   robots: {
     index: true,
@@ -69,16 +57,10 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  ...(siteConfig.search_engines.yandex_verification && {
-    other: {
-      "yandex-verification": siteConfig.search_engines.yandex_verification,
-    },
-  }),
-  ...(siteConfig.search_engines.google_verification && {
-    verification: {
-      google: siteConfig.search_engines.google_verification,
-    },
-  }),
+  ...(yandexToken
+    ? { other: { "yandex-verification": yandexToken } }
+    : {}),
+  ...(googleToken ? { verification: { google: googleToken } } : {}),
 };
 
 export const viewport: Viewport = {
@@ -93,10 +75,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="ru"
-      className={`${manrope.variable} ${inter.variable} h-full`}
-    >
+    <html lang="ru" className={`${manrope.variable} ${inter.variable} h-full`}>
       <body className="min-h-full flex flex-col bg-background text-foreground antialiased font-body">
         <a
           href="#main-content"

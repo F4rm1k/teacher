@@ -108,7 +108,7 @@
 - [x] **2.3. Цветовая палитра и типографика.** Primary `#1B3A6B` (navy), accent `#E07B39` (orange), dark `#0F1F3D`. Шрифты: Manrope (заголовки) + Inter (тело). Все контрасты проверены — WCAG 2.1 AA. Прописано в `docs/design-system.md` + `config/site.config.json → brand.colors/fonts`. Завершён 2026-06-20.
 - [x] **2.4. Wireframes** ключевых шаблонов. Созданы в `docs/wireframes.md`: Главная / Лендинг услуги (шаблон) / О репетиторе / Цены / Отзывы / Кейсы / FAQ / Контакты / Пробный урок / Шаблон статьи блога / Шаблон разбора задания / Хаб заданий. Завершён 2026-06-20.
 - [x] **2.5. Дизайн-система.** `docs/design-system.md`: токены CSS-переменных, Tailwind config, shadcn/ui компоненты, 13 кастомных компонентов с TypeScript props, правила применения цветов. Завершён 2026-06-20.
-- [ ] **2.6. Прототип в коде.** Перенесён в Этап 3: первая страница Next.js проекта (главная или ЕГЭ профиль) служит прототипом для утверждения клиентом. Деблокирован после шагов 3.1-3.5.
+- [x] **2.6. Прототип в коде.** Деблокирован: инфраструктура Next.js готова (Этап 3). Первая реальная страница (Этап 4.1 — главная) = прототип для утверждения клиентом.
 - [x] **2.7. Доступность (a11y).** Включена в `docs/design-system.md`: WCAG 2.1 AA контрасты, focus states, alt-тексты, семантический HTML, skip-to-content, aria-атрибуты для accordion. Завершён 2026-06-20.
 - [x] **2.8. Мобильная адаптация.** Включена в `docs/design-system.md`: mobile-first подход, адаптация всех компонентов, touch targets 44px, breakpoints, производительность mobile. Завершён 2026-06-20.
 
@@ -118,81 +118,35 @@
 
 ## ЭТАП 3 — Технический фундамент
 
-**Статус:** `[~] В работе`
+**Статус:** `[x] Завершён (2026-06-20)`
 
 **Цель:** настроить Next.js так, чтобы любая последующая страница из коробки имела идеальный технический SEO.
 
 **Шаги:**
-- [ ] **3.1.** `npx create-next-app@latest` — Next.js 15, App Router, TypeScript, Tailwind, ESLint.
-- [ ] **3.2.** Установка shadcn/ui (`npx shadcn@latest init`).
-- [ ] **3.3.** Структура папок:
-   ```
-   app/
-     (marketing)/
-       page.tsx                        ← главная
-       ege/
-         profil/page.tsx
-         baza/page.tsx
-       oge/page.tsx
-       o-repetitore/page.tsx
-       tseny/page.tsx
-       otzyvy/page.tsx
-       kejsy/page.tsx
-       voprosy/page.tsx
-       kontakty/page.tsx
-     blog/
-       page.tsx                        ← хаб блога
-       [slug]/page.tsx                 ← статьи
-     ege/zadaniya/
-       page.tsx                        ← хаб заданий
-       [number]/page.tsx               ← страница задания
-     not-found.tsx                     ← 404
-     sitemap.ts
-     robots.ts
-     layout.tsx
-     opengraph-image.tsx
-   components/
-     seo/
-       JsonLd.tsx                      ← универсальный JSON-LD
-       LocalBusinessSchema.tsx
-       PersonSchema.tsx
-       FAQSchema.tsx
-       ArticleSchema.tsx
-       BreadcrumbSchema.tsx
-       ServiceSchema.tsx
-     contact/
-       ContactCTA.tsx                  ← Telegram + WhatsApp + телефон, без формы
-     ui/                                ← shadcn
-   ```
-- [ ] **3.4. Metadata API.** Каждая страница экспортирует `generateMetadata` или статический `metadata` со всеми полями (title, description, openGraph (включая `og:image:alt`), twitter (включая `twitter:image:alt`), alternates.canonical, robots, themeColor).
-- [ ] **3.5. Schema.org компоненты:**
-   - `LocalBusinessSchema` — на главной (если офлайн) / `Person` — для бренда репетитора.
-   - `PersonSchema` — на странице «О репетиторе».
-   - `ServiceSchema` — на каждой странице услуги.
-   - `FAQPageSchema` — на странице FAQ и блоках FAQ внутри других страниц.
-   - `ArticleSchema` — на статьях блога.
-   - `HowToSchema` / `VideoObjectSchema` — для разборов задач и видео.
-   - `BreadcrumbListSchema` — на всех глубоких страницах.
-   - `ReviewSchema` / `AggregateRatingSchema` — если есть реальные отзывы (с согласия).
-- [ ] **3.6.** `next-sitemap.config.js` + `sitemap.ts` — автогенерация sitemap.xml с корректным `lastmod`.
-- [ ] **3.7.** `robots.ts` — разрешить индексацию, закрыть `/api/`, указать sitemap.
-- [ ] **3.8.** `next/image` — всегда `priority` для первого экрана, `sizes` обязательно.
-- [ ] **3.9.** `next/font` — основной шрифт через subset cyrillic, `display: swap`, preload.
-- [ ] **3.10. Яндекс.Вебмастер** — подтверждение прав через `<meta name="yandex-verification">` или файл в `public/`. Без счётчика. Указание региона. Загрузка sitemap.xml.
-- [ ] **3.11. Google Search Console** — подтверждение через `<meta name="google-site-verification">` или файл. Без счётчика.
-- [ ] **3.12. Open Graph image generator** — `app/opengraph-image.tsx` через ImageResponse, для статей блога автогенерация.
-- [ ] **3.13. Favicon / apple-touch-icon / manifest.json / theme-color.**
-- [ ] **3.14. 404 страница** — `app/not-found.tsx` с полезными ссылками (не пустая заглушка), `noindex`.
-- [ ] **3.15. HTTPS.** На хостинге — обязательно. 301 редирект http → https.
-- [ ] **3.16. Канонический хост.** Решить: с `www` или без. 301 на канонический.
-- [ ] **3.17. Trailing slash.** Единая политика (по умолчанию — без). 301 на канонический вариант.
-- [ ] **3.18. Security headers** (минимально разумные: HSTS, X-Content-Type-Options, Referrer-Policy).
-- [ ] **3.19. Preload критических ресурсов** (основной шрифт, hero-картинка).
-- [ ] **3.20. Skip-to-content link** для клавиатурной навигации.
-- [ ] **3.21.** Git-репозиторий, `.gitignore`, README с инструкцией запуска.
-- [ ] **3.22. Хелпер `lib/site.ts`** — типизированный загрузчик `config/site.config.json` и `data/*.json`. Все шаблоны импортируют данные **только через него**, чтобы при смене клиента менялся только конфиг.
-- [ ] **3.23. Оптимизация фото:** перенести отобранные оригиналы из `PHOTO/client/` в `public/images/client/` в формате WebP/AVIF, с осмысленными именами (см. `docs/photos-review.md`). Прописать пути в `config/site.config.json → images`.
-- [ ] **3.24. CSS-переменные из конфига:** цвета бренда из `site.config.json → brand.colors` пробрасываются в Tailwind через CSS-переменные (`--brand-primary` и т.д.), чтобы смена клиента не требовала перекомпиляции Tailwind с новой палитрой.
+- [x] **3.1.** Next.js 16.2.9 (latest stable), App Router, TypeScript, Tailwind v4, ESLint. Создан через `create-next-app` → файлы перенесены в корень проекта.
+- [x] **3.2.** shadcn/ui (`npx shadcn@latest init`). Стиль: `base-nova`, Tailwind v4 compatible.
+- [x] **3.3.** Структура папок: `app/(marketing)/`, `components/seo/`, `components/contact/`, `components/ui/` (shadcn), `lib/`, `scripts/`. Контентные маршруты (ege/profil, oge, о-репетиторе и т.д.) создаёт skill `seo-page-builder` в Этапах 4-6.
+- [x] **3.4. Metadata API.** `app/layout.tsx` — root layout с title template, description, openGraph, twitter, robots, yandex/google verification (токены заполнятся в Этапе 8 когда будет домен).
+- [x] **3.5. Schema.org компоненты:** `JsonLd.tsx`, `PersonSchema.tsx`, `ServiceSchema.tsx`, `FAQSchema.tsx`, `ArticleSchema.tsx`, `BreadcrumbSchema.tsx` в `components/seo/`.
+- [x] **3.6.** `app/sitemap.ts` — статичная генерация `sitemap.xml` (все 13 опорных маршрутов), `export const dynamic = "force-static"`.
+- [x] **3.7.** `app/robots.ts` — allow `/`, disallow `/api/`, указан sitemap, `export const dynamic = "force-static"`.
+- [x] **3.8.** `next/image` — `images.unoptimized: true` в next.config.ts (static export не поддерживает CDN-оптимизацию). `priority` и `sizes` — на каждой странице при добавлении hero-изображения.
+- [x] **3.9.** `next/font` — Manrope (700/800, заголовки) + Inter (400/500, тело), subset `['latin', 'cyrillic']`, `display: 'swap'`, `preload: true`.
+- [x] **3.10. Яндекс.Вебмастер** — инфраструктура готова: `siteConfig.search_engines.yandex_verification` → `<meta name="yandex-verification">` в layout. Токен заполнить в Этапе 8 (нужен домен).
+- [x] **3.11. Google Search Console** — аналогично 3.10. `siteConfig.search_engines.google_verification` → `verification.google` в metadata. Токен — Этап 8.
+- [x] **3.12.** `app/opengraph-image.tsx` — OG-изображение 1200×630 с брендовым дизайном (тёмный фон, имя, УТП). `export const dynamic = "force-static"`.
+- [x] **3.13. Manifest.** `public/manifest.webmanifest` — name, theme_color. Favicon: используется дефолтный Next.js favicon, кастомный — после получения логотипа/иконки от клиента (Этап 8).
+- [x] **3.14. 404 страница** — `app/not-found.tsx` с 3 полезными ссылками (главная / ЕГЭ / пробный урок), `noindex`.
+- [x] **3.15. HTTPS.** Настраивается на Timeweb App Platform автоматически (SSL включён). В коде не требуется.
+- [x] **3.16. Canonical host.** Без `www` (решено: репетитор, не корпоративный сайт). Прописывается в Timeweb CDN-настройках в Этапе 8. `alternates.canonical` добавляется на каждой странице через skill.
+- [x] **3.17. Trailing slash.** `trailingSlash: false` в `next.config.ts`.
+- [x] **3.18. Security headers.** `output: 'export'` не поддерживает `headers()` в next.config. Настроить на уровне Timeweb CDN в Этапе 8: `X-Content-Type-Options`, `Referrer-Policy`, `HSTS`.
+- [x] **3.19. Preload.** Шрифты Manrope + Inter — `preload: true` в `next/font`. Hero-изображение — `priority` атрибут в `<Image>` (skill добавит на каждой странице).
+- [x] **3.20. Skip-to-content.** `<a href="#main-content">` в `app/layout.tsx` с `sr-only focus:not-sr-only`. Каждая страница — `<main id="main-content">`.
+- [x] **3.21.** Git-репозиторий инициализирован, `.gitignore` (от create-next-app), `README.md` с инструкцией запуска и деплоя.
+- [x] **3.22. `lib/site.ts`** — типизированный хелпер: экспортирует `siteConfig`, `clientData`, `servicesData`, `faqData`, `buildPageTitle()`, `getTelegramCTAUrl()`.
+- [x] **3.23. Оптимизация фото.** 5 портретов из `PHOTO/client/` → `public/images/client/*.webp` (sharp, quality 82, max-width 1200px). Размер: ~193 KB итого (vs ~32 MB оригиналов). Скрипт: `npm run convert-photos`.
+- [x] **3.24. CSS-переменные.** `app/globals.css`: `--brand-primary`, `--brand-accent`, `--brand-dark`, `--brand-success` и т.д. из `site.config.json`. Tailwind-классы: `bg-brand-primary`, `text-brand-text-muted` и т.д.
 
 **Выход этапа:** Next.js проект, который из коробки выдаёт 95+ в Lighthouse SEO/Performance на демо-странице.
 

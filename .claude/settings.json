@@ -10,7 +10,11 @@
       "PowerShell(cmd /c \"rmdir /s /q c:\\\\repetitor\\\\nextapp && echo Deleted\")",
       "PowerShell(cmd /c \"cd /d c:\\\\repetitor && npx --yes shadcn@latest init --base-color blue --defaults 2>&1\")",
       "PowerShell(cmd /c \"del /f c:\\\\repetitor\\\\app\\\\page.tsx && echo Deleted default page.tsx\")",
-      "PowerShell(cmd /c \"cd /d c:\\\\repetitor && git init && git add -A && git commit -m \"\"feat: init Next.js 16 project with Tailwind v4 + shadcn/ui \\(Stage 3\\)\"\" 2>&1\")"
+      "PowerShell(cmd /c \"cd /d c:\\\\repetitor && git init && git add -A && git commit -m \"\"feat: init Next.js 16 project with Tailwind v4 + shadcn/ui \\(Stage 3\\)\"\" 2>&1\")",
+      "PowerShell(cmd /c \"cd /d c:\\\\repetitor && git log --oneline 2>&1\")",
+      "PowerShell(cmd /c \"cd /d c:\\\\repetitor && npm run build 2>&1\")",
+      "PowerShell(cmd /c \"cd /d c:\\\\repetitor && npm install sharp --save-dev 2>&1\")",
+      "PowerShell(cmd /c \"cd /d c:\\\\repetitor && node scripts/convert-photos.mjs 2>&1\")"
     ]
   }
 }

@@ -111,11 +111,11 @@
 
 ---
 
-## 🛠 Технический стек (черновик, утвердится в Этапе 3)
+## 🛠 Технический стек (утверждён в Этапе 3)
 
-- **Фреймворк:** Next.js 15 (App Router) — SSG, отличный SEO из коробки.
-- **Стилизация:** Tailwind CSS + shadcn/ui.
-- **Хостинг:** Timeweb Cloud App Platform (статичный билд Next.js, `next build` + static export). Домен подтягиваем перед запуском.
+- **Фреймворк:** Next.js 16.2.9 (App Router, `output: 'export'`) — SSG, статичный билд.
+- **Стилизация:** Tailwind CSS v4 + shadcn/ui (стиль base-nova).
+- **Хостинг:** Timeweb Cloud App Platform (статичный билд Next.js, `next build` → `out/`). Домен подтягиваем перед запуском.
 - **Аналитика:** **нет** счётчиков на сайте (ни Метрики, ни GA). Данные берём из Яндекс.Вебмастер и Google Search Console (они не ставят cookies на пользователей).
 - **Cookies:** нет. Сознательное решение — без них не нужна политика и куки-баннер.
 - **Карты:** Яндекс.Карты (если офлайн, через iframe-ссылку — без счётчика).
@@ -157,6 +157,11 @@
 | Wireframes ключевых страниц (блочная структура) | `docs/wireframes.md` |
 | Дизайн-система: палитра, типографика, компоненты, a11y, mobile | `docs/design-system.md` |
 | Skill для генерации новой страницы | `.claude/skills/seo-page-builder/SKILL.md` |
+| **Хелпер данных (стек, конфиг, CTA)** | `lib/site.ts` |
+| **Schema.org компоненты** | `components/seo/` (JsonLd, Person, Service, FAQ, Article, Breadcrumb) |
+| **CTA-компонент (Telegram)** | `components/contact/ContactCTA.tsx` |
+| **Оптимизированные фото клиента (WebP)** | `public/images/client/` (5 портретов, ~193 KB) |
+| **Скрипт конвертации фото** | `scripts/convert-photos.mjs` (`npm run convert-photos`) |
 | Исходное исследование от ChatGPT | `deep-research-report.md` |
 | Образец SEO-выжимки (для понимания методологии) | `seo-research.md` |
 | **Обзор фотографий клиента (какие использовать)** | `docs/photos-review.md` |
@@ -238,19 +243,22 @@ c:\repetitor\
 
 ## 🧭 Текущий этап
 
-**Сейчас:** `[ ] Этап 3 — Технический фундамент` (не начат). Готов к старту: дизайн-система в `docs/design-system.md`, wireframes в `docs/wireframes.md`, tone of voice в `docs/tone-of-voice.md`. Детали — в `PLAN.md`.
+**Сейчас:** `[ ] Этап 4 — Основные страницы` (не начат). Технический фундамент готов. Следующий шаг — первая страница через skill `seo-page-builder` (4.1 — Главная `/`).
 
 **Этап 0:** `[x] Завершён 2026-06-20`.
 **Этап 1:** `[x] Завершён 2026-06-20` — портреты ЦА (3), JTBD, конкуренты (5-7 топ-запросов), семантическое ядро (99 распарсенных seed-файлов Wordstat в `docs/wordstat/`: 63 партия 1 + 36 партия 2), финальная карта кластеров + URL-структура (`docs/sitemap-plan.md`), **73 страницы первой волны** в `data/content-matrix.json` (11 опорных + 4 хаба + 58 контентных).
-**Этап 2:** `[x] Завершён 2026-06-20` — tone of voice + E-E-A-T (`docs/tone-of-voice.md`), цветовая палитра (#1B3A6B navy + #E07B39 orange + #0F1F3D dark) + типографика (Manrope + Inter), wireframes 12 шаблонов (`docs/wireframes.md`), дизайн-система с компонентами + a11y + mobile (`docs/design-system.md`), токены в `config/site.config.json`. Шаг 2.6 (прототип в коде) перенесён в начало Этапа 3.
+**Этап 2:** `[x] Завершён 2026-06-20` — tone of voice + E-E-A-T (`docs/tone-of-voice.md`), цветовая палитра (#1B3A6B navy + #E07B39 orange + #0F1F3D dark) + типографика (Manrope + Inter), wireframes 12 шаблонов (`docs/wireframes.md`), дизайн-система с компонентами + a11y + mobile (`docs/design-system.md`), токены в `config/site.config.json`.
+**Этап 3:** `[x] Завершён 2026-06-20` — Next.js 16.2.9 + Tailwind v4 + shadcn/ui, Metadata API, Schema.org компоненты (JsonLd/Person/Service/FAQ/Article/Breadcrumb), sitemap.ts + robots.ts + not-found.tsx + opengraph-image.tsx, Manrope+Inter (cyrillic), CSS-переменные бренда, lib/site.ts, ContactCTA.tsx, 5 WebP-портретов (193 KB). Деплой-зависимые шаги (HTTPS, security headers, verification tokens) — Этап 8.
 
 **Закреплённые решения по проекту:**
-- Хостинг: **Timeweb Cloud App Platform** (статичный билд Next.js).
+- Хостинг: **Timeweb Cloud App Platform** (статичный билд Next.js, `output: 'export'`).
 - Домен: ещё не куплен, подтягиваем перед запуском (Этап 8). Не блокирует разработку.
 - Сроки: без жёсткого дедлайна.
 - Контакты на сайте: **только Telegram @l4gh7** (телефон / email клиент не публикует).
 - НЕ писать «магистр математики» (явный запрет, вопрос 80).
 - На сайте нет форм, нет счётчиков, нет cookies. Аналитика — Яндекс.Вебмастер + Google Search Console (без скриптов).
 - **Дизайн:** navy #1B3A6B primary + orange #E07B39 accent + dark #0F1F3D; шрифты Manrope (заголовки) + Inter (тело); WCAG 2.1 AA.
+- **Стек:** Next.js 16 + Tailwind v4 + shadcn/ui (стиль base-nova). Static export → `out/`.
+- **Security headers** (HSTS, X-Content-Type-Options, Referrer-Policy) — настраивать на Timeweb CDN в Этапе 8.
 
-**Следующий шаг:** стартовать Этап 3 — технический фундамент (npx create-next-app, shadcn/ui, структура папок, metadata API, schema.org, sitemap, robots, a11y, шрифты, изображения). Полный план в `PLAN.md` (шаги 3.1-3.24).
+**Следующий шаг:** стартовать Этап 4 — Главная страница (`/`). Использовать skill `seo-page-builder`. Полный ритуал итерации — в `PLAN.md` (раздел «Этап 4»).
