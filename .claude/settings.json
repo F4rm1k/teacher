@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(/.claude/skills/seo-page-builder/**)",
+      "PowerShell(cmd /c \"type c:\\\\repetitor\\\\nextapp\\\\CLAUDE.md\")",
+      "PowerShell(cmd /c \"type c:\\\\repetitor\\\\nextapp\\\\next.config.ts\")",
+      "PowerShell(cmd /c \"type c:\\\\repetitor\\\\nextapp\\\\package.json\")",
+      "PowerShell(cmd /c \"dir c:\\\\repetitor\\\\nextapp\\\\app /b\")",
+      "PowerShell(cmd /c \"move c:\\\\repetitor\\\\nextapp\\\\app c:\\\\repetitor\\\\app && move c:\\\\repetitor\\\\nextapp\\\\public c:\\\\repetitor\\\\public && move c:\\\\repetitor\\\\nextapp\\\\node_modules c:\\\\repetitor\\\\node_modules && copy c:\\\\repetitor\\\\nextapp\\\\package.json c:\\\\repetitor\\\\package.json && copy c:\\\\repetitor\\\\nextapp\\\\package-lock.json c:\\\\repetitor\\\\package-lock.json && copy c:\\\\repetitor\\\\nextapp\\\\tsconfig.json c:\\\\repetitor\\\\tsconfig.json && copy c:\\\\repetitor\\\\nextapp\\\\next.config.ts c:\\\\repetitor\\\\next.config.ts && copy c:\\\\repetitor\\\\nextapp\\\\next-env.d.ts c:\\\\repetitor\\\\next-env.d.ts && copy c:\\\\repetitor\\\\nextapp\\\\postcss.config.mjs c:\\\\repetitor\\\\postcss.config.mjs && copy c:\\\\repetitor\\\\nextapp\\\\eslint.config.mjs c:\\\\repetitor\\\\eslint.config.mjs && copy c:\\\\repetitor\\\\nextapp\\\\.gitignore c:\\\\repetitor\\\\.gitignore && echo DONE\")",
+      "PowerShell(cmd /c \"rmdir /s /q c:\\\\repetitor\\\\nextapp && echo Deleted\")",
+      "PowerShell(cmd /c \"cd /d c:\\\\repetitor && npx --yes shadcn@latest init --base-color blue --defaults 2>&1\")",
+      "PowerShell(cmd /c \"del /f c:\\\\repetitor\\\\app\\\\page.tsx && echo Deleted default page.tsx\")",
+      "PowerShell(cmd /c \"cd /d c:\\\\repetitor && git init && git add -A && git commit -m \"\"feat: init Next.js 16 project with Tailwind v4 + shadcn/ui \\(Stage 3\\)\"\" 2>&1\")"
+    ]
+  }
+}

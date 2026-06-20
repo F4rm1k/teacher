@@ -1,0 +1,137 @@
+{
+  "_comment": "ГЛАВНЫЙ КОНФИГ САЙТА. Точка подмены клиента. При смене заказчика — меняется только этот файл + папки с фото + data/*.json. Шаблоны страниц, компоненты, дизайн-система — остаются. Перед сменой клиента читать docs/client-swap.md.",
+  "_version": "0.2.0",
+  "_status": "partially_filled",
+  "_filled_at": "2026-06-20",
+
+  "brand": {
+    "person_name_short": "Артём",
+    "person_full_name": "Чернов Артём Сергеевич",
+    "brand_name": null,
+    "is_personal_brand": true,
+    "domain": null,
+    "site_url": null,
+    "logo": {
+      "light": null,
+      "dark": null,
+      "favicon": null
+    },
+    "colors": {
+      "primary": "#1B3A6B",
+      "primary_hover": "#2953A3",
+      "accent": "#E07B39",
+      "accent_dark": "#A84E10",
+      "background_light": "#FFFFFF",
+      "background_surface": "#F6F8FC",
+      "background_surface_accent": "#FFF4EB",
+      "background_dark": "#0F1F3D",
+      "text_primary": "#1C1C2E",
+      "text_muted": "#4A5568",
+      "success": "#059669",
+      "border": "#E2E8F0"
+    },
+    "theme_color": "#1B3A6B",
+    "fonts": {
+      "heading": "Manrope",
+      "body": "Inter"
+    },
+    "tone_of_voice": "expert_honest"
+  },
+
+  "contact": {
+    "phone": null,
+    "phone_clean": null,
+    "telegram_username": "l4gh7",
+    "telegram_url": "https://t.me/l4gh7",
+    "whatsapp_number": null,
+    "whatsapp_url": null,
+    "email": null,
+    "preferred_first_contact": "telegram",
+    "working_hours": null,
+    "cta_messages": {
+      "whatsapp_prefill": "Здравствуйте! Интересует подготовка к ЕГЭ по математике.",
+      "telegram_prefill": "Здравствуйте! Интересует подготовка к ЕГЭ по математике."
+    }
+  },
+
+  "legal": {
+    "_comment": "На сайте нет форм и нет аналитики — оператором ПД сайт не является. Юр.форма репетитора хранится здесь только для договоров с учениками (вне сайта), на страницах не используется.",
+    "entity_type": "самозанятый",
+    "entity_name": "Чернов Артём Сергеевич",
+    "inn": null,
+    "ogrnip": null
+  },
+
+  "geo": {
+    "is_online": true,
+    "is_offline": false,
+    "city": "Москва",
+    "districts": [],
+    "service_area": "Вся Россия (онлайн, преимущественно ученики из больших городов)"
+  },
+
+  "social": {
+    "vk": null,
+    "telegram_channel": null,
+    "youtube": null,
+    "rutube": null,
+    "instagram": null,
+    "tiktok": null,
+    "profi_ru": null,
+    "avito": "https://www.avito.ru/brands/f5a7dd4b931b7c6d43de50f99fa111f0?src=sharing",
+    "yandex_uslugi": null,
+    "sameAs": [
+      "https://www.avito.ru/brands/f5a7dd4b931b7c6d43de50f99fa111f0?src=sharing",
+      "https://t.me/l4gh7"
+    ]
+  },
+
+  "images": {
+    "_comment": "Маппинг логических ролей → пути к файлам. Контентные страницы ссылаются на роли, а не на конкретные имена файлов. При смене клиента переопределяются только пути. На Этапе 3 фото переезжают из PHOTO/client/ в public/images/client/ в формате WebP.",
+    "hero_main": "/images/client/portrait-formal.webp",
+    "hero_about": "/images/client/portrait-thinking.webp",
+    "portrait_thinking": "/images/client/portrait-thinking.webp",
+    "portrait_smiling": "/images/client/portrait-smiling.webp",
+    "portrait_working_laptop": "/images/client/portrait-working.webp",
+    "portrait_formal": "/images/client/portrait-formal.webp",
+    "diploma_university": "/images/client/diploma-finuniversity.webp",
+    "diploma_retraining": "/images/client/diploma-retraining-math.webp",
+    "certificate_ege_expert": "/images/client/certificate-ege-expert.webp",
+    "og_default": "/images/client/og-default.png",
+    "twitter_default": "/images/client/og-default.png",
+    "_source_mapping": {
+      "_comment": "Какие исходники из PHOTO/client/ становятся какими ролями (см. docs/photos-review.md).",
+      "portrait-formal.webp": "59.jpg",
+      "portrait-thinking.webp": "48.jpg",
+      "portrait-smiling.webp": "52.jpg",
+      "portrait-working.webp": "57.jpg",
+      "avatar-circle.webp": "49.jpg"
+    }
+  },
+
+  "search_engines": {
+    "_comment": "Только подтверждение прав в Вебмастере/Search Console. Никаких счётчиков на странице. Эти токены вставляются в <meta name=\"...\"> в layout.tsx.",
+    "yandex_verification": null,
+    "google_verification": null
+  },
+
+  "features": {
+    "has_blog": true,
+    "has_tasks_hub": true,
+    "has_pricing_page": true,
+    "has_reviews_page": true,
+    "has_cases_page": true,
+    "has_faq_page": true,
+    "has_trial_lesson_page": true
+  },
+
+  "references": {
+    "_comment": "Указатели на внешние источники данных, не дублируем содержимое сюда.",
+    "client_facts": "data/client.json",
+    "services_and_pricing": "data/services.json",
+    "reviews": "data/reviews.json",
+    "cases": "data/cases.json",
+    "faq": "data/faq.json",
+    "content_matrix": "data/content-matrix.json"
+  }
+}

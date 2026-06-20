@@ -1,0 +1,261 @@
+{
+  "_comment": "Источник правды о клиенте. Заполнен из ответов клиента (docs/client-answers.md). Не выдумывать ничего поверх этого. Если факта нет — спрашивать у клиента, не догадываться.",
+  "_status": "filled",
+  "_filled_at": "2026-06-20",
+  "_source": "docs/client-answers.md",
+
+  "brand": {
+    "person_full_name": "Чернов Артём Сергеевич",
+    "person_name_short": "Артём",
+    "person_age": 24,
+    "is_personal_brand": true,
+    "brand_name": null,
+    "tone_of_voice": null,
+    "tagline_short": null,
+    "_note_magister_math": "НЕ ПИСАТЬ «магистр математики» на сайте (явный запрет клиента, вопрос 80). У клиента бакалавр экономики + проф. переподготовка «Учитель математики»."
+  },
+
+  "personal": {
+    "city_now": "Москва",
+    "city_origin": "Казань",
+    "bio_short_safe_facts": "Окончил Финансовый университет при Правительстве РФ, бакалавриат, направление «Экономика», 2020-2024. Прошёл профессиональную переподготовку по программе «Учитель математики». Действующий эксперт ЕГЭ по математике. Призёр всероссийской олимпиады по математике (2020). Преподаёт математику 6 лет, репетиторствует с 2020 года.",
+    "photos_available": true
+  },
+
+  "credentials": {
+    "university": {
+      "name": "Финансовый университет при Правительстве РФ",
+      "direction": "Экономика",
+      "level": "бакалавриат",
+      "years": "2020-2024",
+      "has_diploma_scan": true
+    },
+    "master_degree": null,
+    "phd_degree": null,
+    "additional_education": [
+      {
+        "institution": "ЧОУ ДПО «Академия ПК и ПП»",
+        "program": "Учитель математики",
+        "year": 2024,
+        "type": "профессиональная переподготовка"
+      },
+      {
+        "institution": "ЧОУ ДПО «Академия ПК и ПП»",
+        "program": "Подготовка экспертов по проверке экзаменационных работ ЕГЭ по математике",
+        "year": 2024,
+        "type": "повышение квалификации"
+      }
+    ],
+    "school_teacher": false,
+    "university_teacher": false,
+    "is_active_ege_expert": true,
+    "ege_expert_description": "Действующий эксперт ЕГЭ по математике, проверяет экзаменационные работы.",
+    "is_methodist": false,
+    "is_textbook_author": false,
+    "olympiad_achievements": [
+      {
+        "title": "Призёр Всероссийской олимпиады школьников по математике",
+        "year": 2020,
+        "role": "участник как школьник"
+      }
+    ],
+    "awards": [],
+    "years_teaching_total": 6,
+    "tutoring_since_year": 2020,
+    "own_ege_results": {
+      "profile_math_attempt_1": 100,
+      "profile_math_attempt_2": 98,
+      "note": "Сам сдавал профильную математику дважды на 100 и 98 баллов."
+    }
+  },
+
+  "services": {
+    "grades": ["10", "11"],
+    "directions": {
+      "ege_profile": true,
+      "ege_base": true,
+      "oge": true,
+      "olympiads": false,
+      "vuz_dvi": false,
+      "school_pull_up": false
+    },
+    "primary_specialization": "Подготовка к ЕГЭ по профильной математике (10-11 классы)",
+    "format": {
+      "online_only": true,
+      "offline": false,
+      "platform_description": "Онлайн-доска, у каждого ученика своё место. Преподаватель сразу видит решения всех учеников.",
+      "client_requirements": "Ноутбук/компьютер, мышка, микрофон."
+    },
+    "individual": true,
+    "group": {
+      "available": true,
+      "size_min": 3,
+      "size_max": 5,
+      "is_primary_format": true
+    },
+    "lesson_duration_minutes_standard": 90,
+    "lesson_duration_minutes_billed": 60,
+    "frequency_per_week_standard": 2,
+    "preparation_duration": "Подготовка с нуля обычно рассчитана на полный учебный год при регулярных занятиях 2 раза в неделю.",
+    "pre_ege_intensives": true,
+    "pre_ege_intensives_description": "Перед ЕГЭ есть дополнительные занятия для повторения материала."
+  },
+
+  "pricing": {
+    "_comment": "Цена одинакова для ЕГЭ профиль/база/ОГЭ. Скидок за абонемент нет.",
+    "individual_per_60min_rub": 5000,
+    "individual_per_90min_rub_observed": null,
+    "group_per_60min_rub": 1660,
+    "packages": [],
+    "trial_lesson": {
+      "available": true,
+      "free": true,
+      "duration_minutes": null
+    },
+    "payment_methods": ["карта"],
+    "contract": {
+      "default": false,
+      "on_request": true
+    },
+    "cancellation_policy": "Условия отмен и переносов обсуждаются на пробном занятии."
+  },
+
+  "results": {
+    "students_total_career": "300+",
+    "students_last_season_count": 56,
+    "season_label": "ЕГЭ-2026",
+    "average_score_last_season": 86.8,
+    "ege_80_plus_count": 26,
+    "ege_90_plus_count": 16,
+    "ege_100_count": 2,
+    "ege_min_score_last_season": 64,
+    "universities_admitted_to": [
+      "МГУ",
+      "НИУ ВШЭ",
+      "МГТУ им. Н. Э. Баумана",
+      "НГУ"
+    ],
+    "universities_admitted_to_note": "И другие ведущие вузы России. Полный список не предоставлен.",
+    "has_score_screenshots_on_request": true,
+    "video_testimonials": {
+      "long_version_url": "https://disk.yandex.ru/i/Ag1JbYPNhMXolA",
+      "short_version_url": "https://disk.yandex.ru/d/NEgvdbLQxXaM2g"
+    },
+    "text_reviews_location": "В профиле клиента на Авито, в отдельном альбоме.",
+    "consent_for_real_cases": "будет показано на пробном занятии (клиент собирает согласия сам)",
+    "has_100_score_student": true,
+    "has_star_cases": true
+  },
+
+  "usp": {
+    "main_points": [
+      "Действующий эксперт ЕГЭ по математике",
+      "Сам сдавал профильную математику на 100 и 98 баллов",
+      "Авторская методика подготовки на понимание, без зубрёжки",
+      "Небольшие группы 3-5 человек, внимание каждому ученику",
+      "Индивидуальная проверка домашних заданий до урока",
+      "Записи всех занятий",
+      "Регулярные отчёты для родителей",
+      "Таблица отслеживания прогресса по каждому заданию",
+      "Возможность задавать вопросы практически в любое время"
+    ],
+    "vs_online_schools": "В отличие от крупных онлайн-школ, обучение проходит в небольших группах по 3-5 человек, где преподаватель уделяет внимание каждому ученику. Постоянная обратная связь, проверка домашних заданий до урока, возможность задавать вопросы практически в любое время.",
+    "methodology": "Авторская методика подготовки к ЕГЭ по профильной математике, основанная на глубоком понимании тем и регулярной практике без механической зубрёжки.",
+    "uses_own_materials": true,
+    "guarantee_policy": "Гарантия результата не заявляется. Цель подготовки — довести ученика до желаемого балла при условии регулярной работы и выполнения рекомендаций преподавателя. По еженедельным отчётам родитель видит, на каком этапе подготовки находится ребёнок. Средний результат учеников за прошлый сезон — 86,8 балла.",
+    "main_client_fear_to_remove": "Боюсь, что потрачу время и деньги, а высокий результат не получу.",
+    "fear_removal_levers": [
+      "экспертность преподавателя (действующий эксперт ЕГЭ)",
+      "прозрачный контроль прогресса (еженедельные отчёты)",
+      "небольшие группы",
+      "подтверждённые результаты выпускников"
+    ],
+    "parent_feedback_quote": "Постоянная обратная связь в виде отчётов о том, как занимаются дети + пробники, по которым видно, на сколько баллов ребёнок пишет ЕГЭ прямо сейчас, и виден прогресс."
+  },
+
+  "contacts": {
+    "telegram_username": "l4gh7",
+    "telegram_url": "https://t.me/l4gh7",
+    "phone": null,
+    "whatsapp_number": null,
+    "email_public": null,
+    "preferred_first_contact": "Telegram",
+    "working_hours": null
+  },
+
+  "legal": {
+    "form": "самозанятый",
+    "inn": null,
+    "for_contracts_only": true
+  },
+
+  "audience": {
+    "who_pays_percent": "99% родитель",
+    "payer_profile": "родитель школьника 17 лет",
+    "social_segment": "средний",
+    "current_acquisition_channels": ["Profi.ru", "Авито"],
+    "frequent_first_questions": [
+      "Смогу ли подготовить ребёнка",
+      "Цена"
+    ],
+    "frequent_objections": [
+      "Дорого",
+      "Индивидуальные занятия лучше группы"
+    ]
+  },
+
+  "geography": {
+    "online_for_whole_russia": true,
+    "based_in": "Москва",
+    "client_geography_notes": "Ученики приходят из всей России, в основном из больших городов. Из малых городов единицы. Не работает с учениками из Дагестана и Чечни (по решению клиента из-за проблем в работе).",
+    "offline_lessons": false,
+    "home_visits": false,
+    "coworking_classes": false
+  },
+
+  "social": {
+    "avito": "https://www.avito.ru/brands/f5a7dd4b931b7c6d43de50f99fa111f0?src=sharing",
+    "profi_ru": "уточнить ссылку",
+    "vk": null,
+    "telegram_channel": null,
+    "youtube": null,
+    "instagram": null
+  },
+
+  "content_production": {
+    "willing_to_comment_and_explain": true,
+    "willing_to_record_video": true,
+    "has_ready_lesson_notes": false,
+    "has_existing_articles": false,
+    "who_writes_articles": "Claude пишет драфт, клиент редактирует (вариант по умолчанию, уточнить)"
+  },
+
+  "competitors": {
+    "knows_them": true,
+    "favorite_site_reference": null
+  },
+
+  "seasonality": {
+    "peak_period": "сентябрь - март",
+    "slow_period": "апрель - август (постепенное снижение)"
+  },
+
+  "timeline": {
+    "mvp_deadline": null,
+    "full_launch_deadline": null,
+    "budget_ceiling_rub": null
+  },
+
+  "_data_gaps_to_clarify_later": [
+    "Личный телефон / WhatsApp (вопросы 47, 48) — клиент не указал, основной канал Telegram",
+    "Email для публикации (50)",
+    "VK / YouTube / RuTube (51, 52) — на момент заполнения нет",
+    "Время работы / готовности отвечать (54)",
+    "ИНН самозанятого (56)",
+    "Скан Profi.ru профиля — точный URL (62)",
+    "Реквизиты для договора оферты, если будет заключаться",
+    "Логотип / фирменные цвета (5) — оформление дизайна на Этапе 2",
+    "Домен (7) — Этап 0.2 / исполнитель",
+    "Сроки запуска MVP, бюджет (76-78)"
+  ]
+}

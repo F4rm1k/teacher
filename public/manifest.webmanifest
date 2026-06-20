@@ -1,0 +1,17 @@
+{
+  "name": "Артём - репетитор по математике",
+  "short_name": "Артём-репетитор",
+  "description": "Онлайн-репетитор по математике. ЕГЭ, ОГЭ. Действующий эксперт ЕГЭ.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1B3A6B",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}

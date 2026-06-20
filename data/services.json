@@ -1,0 +1,89 @@
+{
+  "_comment": "Перечень услуг с ценами. Используется на страницах /tseny, /ege/profil, /ege/baza, /oge, главной и т.д. Цены одинаковые для профиль/база/ОГЭ.",
+  "_status": "filled",
+  "_filled_at": "2026-06-20",
+  "_source": "docs/client-answers.md",
+
+  "currency": "RUB",
+  "billing_unit_minutes": 60,
+  "standard_lesson_duration_minutes": 90,
+
+  "services": [
+    {
+      "id": "ege-profile-individual",
+      "title": "Подготовка к ЕГЭ по профильной математике (индивидуально)",
+      "direction": "ege_profile",
+      "format": "individual",
+      "grades": ["10", "11"],
+      "price_per_60min_rub": 5000,
+      "lesson_duration_minutes": 90,
+      "frequency_per_week_recommended": 2,
+      "description_safe_facts": "Индивидуальные онлайн-занятия по профильной математике. Авторская методика. Преподаватель — действующий эксперт ЕГЭ.",
+      "what_included": [
+        "Онлайн-доска (свой холст для ученика)",
+        "Запись каждого занятия",
+        "Проверка домашних заданий до урока",
+        "Возможность задавать вопросы практически в любое время",
+        "Таблица отслеживания прогресса по каждому заданию ЕГЭ",
+        "Регулярные отчёты для родителей"
+      ]
+    },
+    {
+      "id": "ege-profile-group",
+      "title": "Подготовка к ЕГЭ по профильной математике (группа 3-5 человек)",
+      "direction": "ege_profile",
+      "format": "group",
+      "group_size_min": 3,
+      "group_size_max": 5,
+      "grades": ["10", "11"],
+      "price_per_60min_rub": 1660,
+      "lesson_duration_minutes": 90,
+      "frequency_per_week_recommended": 2,
+      "description_safe_facts": "Групповые онлайн-занятия в мини-группах 3-5 человек. У каждого ученика свой холст на онлайн-доске, преподаватель сразу видит решения всех учеников. По методике и сопровождению формат не уступает индивидуальным занятиям.",
+      "what_included": [
+        "Своё место на онлайн-доске для каждого ученика",
+        "Запись каждого занятия",
+        "Индивидуальная проверка домашних заданий каждого ученика",
+        "Возможность задавать вопросы практически в любое время",
+        "Таблица отслеживания прогресса",
+        "Регулярные отчёты для родителей"
+      ]
+    },
+    {
+      "id": "ege-base",
+      "title": "Подготовка к ЕГЭ по базовой математике",
+      "direction": "ege_base",
+      "format": "individual_or_group",
+      "grades": ["10", "11"],
+      "price_per_60min_individual_rub": 5000,
+      "price_per_60min_group_rub": 1660,
+      "description_safe_facts": "Подготовка к ЕГЭ по базовой математике. Цена одинаковая с профильным уровнем. Возможен индивидуальный и групповой формат."
+    },
+    {
+      "id": "oge",
+      "title": "Подготовка к ОГЭ по математике (9 класс)",
+      "direction": "oge",
+      "format": "individual_or_group",
+      "grades": ["9"],
+      "price_per_60min_individual_rub": 5000,
+      "price_per_60min_group_rub": 1660,
+      "description_safe_facts": "Подготовка к ОГЭ по математике. Цена одинаковая с ЕГЭ."
+    },
+    {
+      "id": "trial-lesson",
+      "title": "Пробный урок",
+      "is_trial": true,
+      "free": true,
+      "price_per_60min_rub": 0,
+      "description_safe_facts": "Бесплатное пробное занятие. На пробном уроке обсуждается уровень ученика, цели, формат работы и условия (отмены, переносы, договор)."
+    }
+  ],
+
+  "policies": {
+    "packages_discount": false,
+    "abonement_discount": false,
+    "payment_methods": ["карта"],
+    "contract_on_request": true,
+    "cancellation_policy_visible_on_site": "Условия переносов и отмен занятий обсуждаются на пробном уроке."
+  }
+}
