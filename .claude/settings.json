@@ -14,7 +14,31 @@
       "PowerShell(cmd /c \"cd /d c:\\\\repetitor && git log --oneline 2>&1\")",
       "PowerShell(cmd /c \"cd /d c:\\\\repetitor && npm run build 2>&1\")",
       "PowerShell(cmd /c \"cd /d c:\\\\repetitor && npm install sharp --save-dev 2>&1\")",
-      "PowerShell(cmd /c \"cd /d c:\\\\repetitor && node scripts/convert-photos.mjs 2>&1\")"
+      "PowerShell(cmd /c \"cd /d c:\\\\repetitor && node scripts/convert-photos.mjs 2>&1\")",
+      "Bash(npm run *)",
+      "Bash(node -e ' *)",
+      "Bash(New-Item -ItemType Directory -Path \"c:\\\\repetitor\\\\app\\\\otzyvy\" -Force)",
+      "Bash(Write-Host \"Dir created\")",
+      "Bash(node -e \"const d = require\\('./data/client.json'\\); console.log\\(JSON.stringify\\(Object.keys\\(d\\), null, 2\\)\\); console.log\\('experience:', JSON.stringify\\(d.experience, null, 2\\)\\);\")",
+      "Bash(node -e \"const d = require\\('./data/client.json'\\); console.log\\('credentials:', JSON.stringify\\(d.credentials, null, 2\\)\\);\")",
+      "Bash(node -e \"const d = require\\('./data/client.json'\\); console.log\\('personal:', JSON.stringify\\(d.personal, null, 2\\)\\);\")",
+      "WebFetch(domain:rg.ru)",
+      "Bash(node -e \"const c=require\\('./config/site.config.json'\\); console.log\\(JSON.stringify\\(c.images, null, 2\\)\\)\")",
+      "Bash(node -e \"const c=require\\('./data/client.json'\\); console.log\\(JSON.stringify\\(c.credentials, null, 2\\)\\)\")",
+      "Bash(node -e \"const fs=require\\('fs'\\); const txt=fs.readFileSync\\('c:/repetitor/app/ege/zadaniya-baza/page.tsx','utf8'\\); const emojis=txt.match\\(/[\\\\u{1F300}-\\\\u{1F9FF}]|[\\\\u{2600}-\\\\u{27BF}]/gu\\); console.log\\('emoji:', emojis ? emojis.length : 0\\); const links=txt.match\\(/<Link href=/g\\); console.log\\('Link hrefs:', links ? links.length : 0\\); const ctas=txt.match\\(/getTelegramCTAUrl/g\\); console.log\\('CTAs:', ctas ? ctas.length : 0\\); const h1=txt.match\\(/<h1/g\\); console.log\\('H1 count:', h1 ? h1.length : 0\\);\")",
+      "Bash(node -e \"const fs=require\\('fs'\\); const txt=fs.readFileSync\\('c:/repetitor/app/ege/zadaniya-baza/page.tsx','utf8'\\); const linkHrefs=txt.match\\(/<Link\\\\s+href=/g\\); const aHrefs=txt.match\\(/<a\\\\s+href=/g\\); console.log\\('Link hrefs:', linkHrefs ? linkHrefs.length : 0\\); console.log\\('a hrefs:', aHrefs ? aHrefs.length : 0\\); console.log\\('H2 count:', \\(txt.match\\(/<h2/g\\)||[]\\).length\\); console.log\\('data-animate count:', \\(txt.match\\(/data-animate/g\\)||[]\\).length\\); const title='Задания базовой математики ЕГЭ: все 21 номер | Артём Чернов'; const desc='Все 21 задание базового ЕГЭ по математике: темы, баллы, процент выполнения. Эксперт ЕГЭ Артём Чернов. Средний балл 86,8. Пробный урок бесплатен.'; console.log\\('title length:', title.length\\); console.log\\('desc length:', desc.length\\);\")",
+      "Bash(dir \"c:\\\\repetitor\\\\app\\\\ege\\\\zadaniya\")",
+      "Bash(mkdir -p \"c:\\\\repetitor\\\\app\\\\ege\\\\temy\\\\[slug]\")",
+      "Bash(node -e \"const fs = require\\('fs'\\); const f = fs.readFileSync\\('app/ege/temy/metod-intervalov/page.tsx', 'utf8'\\); const emDash = \\(f.match\\(/—/g\\) || []\\).length; const emojis = \\(f.match\\(/[\\\\u{1F300}-\\\\u{1F9FF}]|\\\\u{2600}-\\\\u{26FF}|\\\\u{2700}-\\\\u{27BF}/gu\\) || []\\).length; const oge = \\(f.match\\(/ОГЭ/g\\) || []\\).length; const h1Count = \\(f.match\\(/<h1/g\\) || []\\).length; const h2Count = \\(f.match\\(/<h2/g\\) || []\\).length; const links = \\(f.match\\(/<Link href=/g\\) || []\\).length; const ctaLinks = \\(f.match\\(/getTelegramCTAUrl|href={getTelegram/g\\) || []\\).length; console.log\\('em dash:', emDash, emDash === 0 ? 'OK' : 'FAIL'\\); console.log\\('emojis:', emojis, emojis === 0 ? 'OK' : 'FAIL'\\); console.log\\('OGE mentions:', oge, oge === 0 ? 'OK' : 'FAIL'\\); console.log\\('H1 count:', h1Count, h1Count === 1 ? 'OK' : 'FAIL'\\); console.log\\('H2 count:', h2Count, h2Count >= 4 ? 'OK' : 'FAIL'\\); console.log\\('Link count:', links, links >= 3 ? 'OK' : 'FAIL'\\); console.log\\('CTA count \\(telegram\\):', ctaLinks, ctaLinks >= 2 ? 'OK' : 'FAIL'\\);\")",
+      "Bash(node -e \"const fs = require\\('fs'\\); const f = fs.readFileSync\\('app/ege/temy/metod-intervalov/page.tsx', 'utf8'\\); console.log\\('File size:', f.length, 'bytes'\\); const linkMatches = f.match\\(/href=\\\\\"\\\\//g\\) || []; console.log\\('href= / count:', linkMatches.length\\); console.log\\('Sample links:', linkMatches.slice\\(0,10\\)\\);\")",
+      "Bash(powershell -Command \"Select-String -Path 'c:\\\\repetitor\\\\app\\\\ege\\\\zadaniya\\\\3\\\\page.tsx' -Pattern '—' | Measure-Object | Select-Object -ExpandProperty Count\")",
+      "Bash(powershell -Command \"Select-String -Path 'c:\\\\repetitor\\\\app\\\\ege\\\\zadaniya\\\\3\\\\page.tsx' -Pattern 'ОГЭ|огэ' | Measure-Object | Select-Object -ExpandProperty Count\")",
+      "Bash(powershell -Command \"\\(Get-Content 'c:\\\\repetitor\\\\app\\\\ege\\\\zadaniya\\\\3\\\\page.tsx' -Raw\\) -match '[\\\\u{1F300}-\\\\u{1F9FF}]|[\\\\u{2600}-\\\\u{26FF}]|[\\\\u{2700}-\\\\u{27BF}]'\")",
+      "Bash(git -C c:\\\\repetitor status)",
+      "Bash(git -C c:\\\\repetitor log --oneline -5)"
+    ],
+    "additionalDirectories": [
+      "c:\\repetitor\\app\\ege\\temy"
     ]
   }
 }

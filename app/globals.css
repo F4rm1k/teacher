@@ -83,6 +83,20 @@
   --brand-border: #E2E8F0;
 }
 
+/* Scroll-triggered animations — elements start hidden via CSS, JS reveals them */
+[data-animate] {
+  opacity: 0;
+  transform: translateY(1.5rem);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-animate] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
 @layer base {
   * {
     @apply border-brand-border outline-ring/50;
@@ -96,3 +110,4 @@
     font-weight: 700;
   }
 }
+

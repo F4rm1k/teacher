@@ -74,7 +74,7 @@
     "directions": {
       "ege_profile": true,
       "ege_base": true,
-      "oge": true,
+      "oge": false,
       "olympiads": false,
       "vuz_dvi": false,
       "school_pull_up": false
@@ -93,7 +93,9 @@
       "size_max": 5,
       "is_primary_format": true
     },
-    "lesson_duration_minutes_standard": 90,
+    "lesson_duration_minutes_standard": 60,
+    "lesson_duration_minutes_options": [60, 90, 120],
+    "_lesson_duration_note": "Ученик выбирает длительность сам: 60, 90 или 120 минут. Стандарт — 60 мин. Цена всегда за 60 мин.",
     "lesson_duration_minutes_billed": 60,
     "frequency_per_week_standard": 2,
     "preparation_duration": "Подготовка с нуля обычно рассчитана на полный учебный год при регулярных занятиях 2 раза в неделю.",
@@ -102,7 +104,8 @@
   },
 
   "pricing": {
-    "_comment": "Цена одинакова для ЕГЭ профиль/база/ОГЭ. Скидок за абонемент нет.",
+    "_comment": "Цена одинакова для ЕГЭ профиль/база. Скидок за абонемент нет.",
+    "_display_rule": "ВСЕГДА показывать цену как X руб./60 мин. НЕ показывать стоимость за 90 или 120 мин. Ученик сам выбирает длительность занятия (60 / 90 / 120 мин), стандарт — 60 мин. Цена всегда указывается за 60 минут.",
     "individual_per_60min_rub": 5000,
     "individual_per_90min_rub_observed": null,
     "group_per_60min_rub": 1660,
@@ -110,7 +113,8 @@
     "trial_lesson": {
       "available": true,
       "free": true,
-      "duration_minutes": null
+      "duration_minutes": 30,
+      "format": "individual_only"
     },
     "payment_methods": ["карта"],
     "contract": {

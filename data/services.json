@@ -1,12 +1,14 @@
 {
-  "_comment": "Перечень услуг с ценами. Используется на страницах /tseny, /ege/profil, /ege/baza, /oge, главной и т.д. Цены одинаковые для профиль/база/ОГЭ.",
+  "_comment": "Перечень услуг с ценами. Используется на страницах /tseny, /ege/profil, /ege/baza, главной и т.д.",
+  "_display_rule": "Везде на сайте писать ТОЛЬКО: 5000 руб./60 мин (инд.) и 1660 руб./60 мин (группа). Ученик выбирает длительность сам: 60, 90 или 120 мин. Стандарт — 60 мин. НЕ показывать стоимость за 90 или 120 мин. Цена всегда за 60 мин.",
   "_status": "filled",
   "_filled_at": "2026-06-20",
-  "_source": "docs/client-answers.md",
+  "_source": "docs/client-answers.md (ответы 19, 20, 24, 25, 27)",
 
   "currency": "RUB",
   "billing_unit_minutes": 60,
-  "standard_lesson_duration_minutes": 90,
+  "standard_lesson_duration_minutes": 60,
+  "lesson_duration_options_minutes": [60, 90, 120],
 
   "services": [
     {
@@ -58,16 +60,6 @@
       "price_per_60min_individual_rub": 5000,
       "price_per_60min_group_rub": 1660,
       "description_safe_facts": "Подготовка к ЕГЭ по базовой математике. Цена одинаковая с профильным уровнем. Возможен индивидуальный и групповой формат."
-    },
-    {
-      "id": "oge",
-      "title": "Подготовка к ОГЭ по математике (9 класс)",
-      "direction": "oge",
-      "format": "individual_or_group",
-      "grades": ["9"],
-      "price_per_60min_individual_rub": 5000,
-      "price_per_60min_group_rub": 1660,
-      "description_safe_facts": "Подготовка к ОГЭ по математике. Цена одинаковая с ЕГЭ."
     },
     {
       "id": "trial-lesson",

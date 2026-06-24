@@ -2,7 +2,7 @@
   "_comment": "Источник правды по уникальности страниц. Перед созданием новой страницы skill seo-page-builder обязан проверить, нет ли пересечения по main_query / cluster_number / intent. После создания страницы skill заменяет 'status': 'planned' на 'published' + дописывает 'published_at' и обновляет 'Карту страниц' в CLAUDE.md.",
   "_status": "filled",
   "_filled_at": "2026-06-20",
-  "_updated_at": "2026-06-20 (после партии 2 Wordstat - добавлено 29 страниц)",
+  "_updated_at": "2026-06-22",
   "_source": "docs/sitemap-plan.md (карта кластеров и URL-структура), docs/wordstat/ (99 seed-файлов = партия 1 + партия 2)",
   "_legend": {
     "stage": "Номер этапа в PLAN.md (4=опорные, 5=хабы, 6=контент)",
@@ -10,13 +10,13 @@
     "intent": "commercial | informational | transactional | navigational | trust",
     "page_type": "main | service_landing | trust_page | pricing | faq | contact | trial_landing | hub | task_breakdown | topic_explainer | blog_article"
   },
-
   "pages": [
     {
       "url": "/",
       "stage": 4,
       "step_in_plan": "4.1",
-      "status": "planned",
+      "status": "published",
+      "published_at": "2026-06-20",
       "cluster_number": 1,
       "cluster_name": "ЕГЭ профильная математика (бренд + общий продукт) + срез по онлайну + Москва",
       "main_query": "репетитор по математике",
@@ -29,16 +29,24 @@
       ],
       "intent": "commercial",
       "page_type": "main",
-      "h1_draft": "Репетитор по математике онлайн. Подготовка к ЕГЭ и ОГЭ",
-      "purpose": "Главная: кто Артём (имя, фото, регалии в 2 строки), какие продукты, какой результат, цена, CTA в Telegram. Закрывает бренд + общий продуктовый запрос + онлайн-формат + Москву.",
+      "h1": "Репетитор по математике онлайн: подготовка к ЕГЭ и ОГЭ",
+      "title": "Репетитор по математике ЕГЭ и ОГЭ онлайн | Артём Чернов",
+      "purpose": "Главная: кто Артём (имя, фото, регалии), какие продукты, какой результат, форматы и цены, CTA в Telegram. Закрывает бренд + общий продуктовый запрос + онлайн-формат + Москву.",
       "anti_cannibalization_note": "Не дублирует /ege/profil (там продуктовый лендинг с фокусом на программу). Не делаем /onlayn и /moskva, они ловятся отсюда.",
-      "wordstat_files": ["c01-01-repetitor-po-matematike.md", "c01-02-repetitor-po-matematike-ege.md", "c05-01-onlayn-repetitor-po-matematike.md", "c06-01-repetitor-po-matematike-moskva.md"]
+      "wordstat_files": [
+        "c01-01-repetitor-po-matematike.md",
+        "c01-02-repetitor-po-matematike-ege.md",
+        "c05-01-onlayn-repetitor-po-matematike.md",
+        "c06-01-repetitor-po-matematike-moskva.md"
+      ],
+      "summary": "Главная страница личного бренда: представление Артёма как эксперта ЕГЭ, цифры ЕГЭ-2026, 4 УТП, форматы и цены, направления, FAQ, CTA в Telegram."
     },
     {
       "url": "/ege/profil",
       "stage": 4,
       "step_in_plan": "4.2",
-      "status": "planned",
+      "status": "published",
+      "published_at": "2026-06-20",
       "cluster_number": 1,
       "cluster_name": "ЕГЭ профильная математика (продукт)",
       "main_query": "профильная математика егэ",
@@ -57,290 +65,559 @@
       ],
       "intent": "commercial",
       "page_type": "service_landing",
-      "h1_draft": "Подготовка к ЕГЭ по профильной математике",
-      "purpose": "Продуктовый лендинг под главный денежный кластер. Программа, форматы (индивидуально/группа), результаты учеников именно по профилю, цена, CTA.",
+      "h1": "Подготовка к ЕГЭ по профильной математике",
+      "title": "Подготовка к ЕГЭ по профильной математике онлайн | Артём Чернов",
+      "purpose": "Продуктовый лендинг под главный денежный кластер. Программа (задания 1-12 и 13-19), форматы (индивидуально/группа), результаты учеников по профилю, цена, CTA.",
       "anti_cannibalization_note": "Главная даёт общий бренд, эта - конкретный продукт «ЕГЭ профиль». H1 и main_query различаются.",
-      "wordstat_files": ["c01-05-profilnaya-matematika-ege.md", "c01-04-matematik-podgotovka-k-ege.md", "c01-06-matematik-ege-kurs.md", "c01-03-repetitor-ege-profil.md", "c01-07-intensiv-ege-matematika.md", "c01-08-ege-po-matematike-za-god.md", "c01-09-ege-po-matematike-na-80.md", "c01-10-ege-matematika-na-90.md", "c01-11-ege-na-100-matematika.md", "c01-12-repetitor-matematika-individualno.md", "c00-02-onlayn-repetitor-ege-matematika-profil.md"]
+      "wordstat_files": [
+        "c01-05-profilnaya-matematika-ege.md",
+        "c01-04-matematik-podgotovka-k-ege.md",
+        "c01-06-matematik-ege-kurs.md",
+        "c01-03-repetitor-ege-profil.md",
+        "c01-07-intensiv-ege-matematika.md",
+        "c01-08-ege-po-matematike-za-god.md",
+        "c01-09-ege-po-matematike-na-80.md",
+        "c01-10-ege-matematika-na-90.md",
+        "c01-11-ege-na-100-matematika.md",
+        "c01-12-repetitor-matematika-individualno.md",
+        "c00-02-onlayn-repetitor-ege-matematika-profil.md"
+      ],
+      "summary": "Продуктовый лендинг под профильную математику ЕГЭ: структура экзамена (задания 1-12 и 13-19), форматы (инд. 5000 руб. / группа 1660 руб.), результаты ЕГЭ-2026 (средний 86,8), методика, когда начинать, FAQ. Уникальный кластер: отличается от главной (общий бренд) и от /ege/baza (базовый уровень)."
     },
     {
       "url": "/ege/baza",
       "stage": 4,
       "step_in_plan": "4.3",
-      "status": "planned",
+      "status": "published",
+      "created_at": "2026-06-20",
       "cluster_number": 2,
       "cluster_name": "ЕГЭ базовая математика",
       "main_query": "базовая математика егэ",
       "main_query_frequency": 208962,
+      "h1": "Подготовка к ЕГЭ по базовой математике",
+      "title": "Подготовка к ЕГЭ по базовой математике онлайн | Артём Чернов",
       "secondary_queries": [
         "математика база подготовка (2655)",
         "как сдать базовую математику (835)",
-        "база репетиторов математики (223)"
+        "база репетиторов математики (223)",
+        "егэ математика базовый уровень (14634)",
+        "задания базовой математики егэ (26282)"
       ],
       "intent": "commercial",
       "page_type": "service_landing",
-      "h1_draft": "Подготовка к ЕГЭ по базовой математике",
-      "purpose": "Лендинг под родителей слабых учеников / гуманитариев. Цель - сдать на 4-5, не на максимум. Отдельный продукт.",
-      "anti_cannibalization_note": "Не путать с /ege/profil. Главный ключ 'базовая математика егэ' - чётко другой запрос.",
-      "wordstat_files": ["c02-01-bazovaya-matematika-ege.md", "c02-03-matematika-baza-podgotovka.md", "c02-04-kak-sdat-bazovuyu-matematiku.md"]
+      "anti_cannibalization_note": "Не путать с /ege/profil. Главный ключ 'базовая математика егэ' - чётко другой запрос. Unique: сравнение база/профиль, таблица оценок 2-5, аудитория гуманитарии.",
+      "wordstat_files": [
+        "c02-01-bazovaya-matematika-ege.md",
+        "c02-03-matematika-baza-podgotovka.md",
+        "c02-04-kak-sdat-bazovuyu-matematiku.md"
+      ],
+      "summary": "Продуктовый лендинг под базовую математику ЕГЭ: сравнение с профилем, 21 задание за 3 часа, таблица оценок (2-5), форматы инд. 5000 / группа 1660 руб., методика, когда начинать, FAQ. Аудитория - гуманитарии и слабые ученики, цель - оценка в аттестат, не 100 баллов."
     },
     {
       "url": "/oge",
-      "stage": 4,
-      "step_in_plan": "4.4",
-      "status": "planned",
-      "cluster_number": 3,
-      "cluster_name": "ОГЭ математика (9 класс)",
-      "main_query": "математик подготовка к огэ",
-      "main_query_frequency": 42402,
-      "secondary_queries": [
-        "репетитор по математике огэ (3434)"
-      ],
-      "intent": "commercial",
-      "page_type": "service_landing",
-      "h1_draft": "Подготовка к ОГЭ по математике",
-      "purpose": "Лендинг для родителей 9-классников. Программа ОГЭ, цены (те же, что у профиля), формат, мини-группы 3-5.",
-      "anti_cannibalization_note": "Отдельный экзамен и аудитория (9 класс vs 10-11 на /ege/*).",
-      "wordstat_files": ["c03-01-repetitor-po-matematike-oge.md", "c03-02-matematik-podgotovka-k-oge.md"]
+      "status": "cancelled",
+      "cancelled_reason": "Клиент не преподаёт ОГЭ. Страницу не делать никогда. ОГЭ не упоминать на сайте.",
+      "cluster_number": 3
     },
     {
       "url": "/o-repetitore",
       "stage": 4,
-      "step_in_plan": "4.6",
-      "status": "planned",
+      "step_in_plan": "4.4",
+      "status": "published",
+      "published_at": "2026-06-21",
       "cluster_number": 8,
       "cluster_name": "Личность + доверие + бренд (E-E-A-T)",
       "main_query": "хороший репетитор по математике",
       "main_query_frequency": 840,
       "secondary_queries": [
+        "репетитор по математике ЕГЭ отзывы (57)",
+        "репетитор онлайн математика отзывы (54)",
+        "что лучше онлайн школа или репетитор (114)",
+        "лучшие репетиторы по профильной математике (55)",
+        "действующий эксперт ЕГЭ математика (бренд)",
         "Артём Чернов репетитор математика (брендовый, n/a до запуска, кластер 14)"
       ],
       "intent": "trust",
       "page_type": "trust_page",
-      "h1_draft": "Об Артёме - как я готовлю к ЕГЭ по математике",
-      "purpose": "Личный бренд: биография, образование (Финансовый университет, ДПО Академия ПК и ПП), регалии (эксперт ЕГЭ, 100 и 98 баллов, призёр ВсОШ-2020), методика, дипломы, фото. Person Schema с sameAs (Авито, Profi.ru).",
-      "anti_cannibalization_note": "Главная говорит про продукт, эта - про человека. Запрет: не писать 'магистр математики' (см. data/client.json).",
-      "wordstat_files": ["c00-03-horoshiy-repetitor-po-matematike.md"]
+      "h1": "Артём Чернов: репетитор по математике и действующий эксперт ЕГЭ",
+      "title": "Артём Чернов - репетитор по математике и эксперт ЕГЭ",
+      "anti_cannibalization_note": "Главная говорит про продукт, эта - про человека. Уникальный кластер: биография, образование, методика, сравнение онлайн-школа vs репетитор. Запрет: не писать 'магистр математики'.",
+      "wordstat_files": [
+        "c00-03-horoshiy-repetitor-po-matematike.md",
+        "c08-01-otzyv-repetitoru-po-matematike.md",
+        "c08-02-onlayn-shkola-ili-repetitor.md"
+      ],
+      "summary": "E-E-A-T страница: биография (Финансовый университет, ДПО, эксперт ЕГЭ, призёр ВсОШ-2020, 100 и 98 баллов), методика на понимание, формат занятий, ЕГЭ-2026 (56 учеников, средний 86,8), сравнение онлайн-школа vs репетитор, видео-отзывы родителей, FAQ. Person Schema расширенная с hasCredential и award."
     },
     {
       "url": "/tseny",
       "stage": 4,
-      "step_in_plan": "4.7",
-      "status": "planned",
+      "step_in_plan": "4.5",
+      "status": "published",
+      "published_at": "2026-06-21",
       "cluster_number": 7,
       "cluster_name": "Цены / стоимость",
       "main_query": "сколько стоит репетитор по математике",
       "main_query_frequency": 1002,
+      "h1": "Стоимость занятий с репетитором по математике",
+      "title": "Сколько стоит репетитор по математике | Цены | Артём Чернов",
       "secondary_queries": [
         "репетитор по математике цена (927)",
         "стоимость репетитора по математике (611)",
-        "репетитор математики недорого (147)"
+        "сколько стоит час репетитора по математике (204)",
+        "репетитор по математике цены за час (186)",
+        "репетитор егэ математика цена (100)",
+        "сколько стоит репетитор по профильной математике (87)",
+        "стоимость занятия с репетитором по математике (51)"
       ],
       "intent": "commercial",
       "page_type": "pricing",
-      "h1_draft": "Стоимость занятий",
-      "purpose": "Полная ценовая сетка: индивидуально 5000 ₽/60 мин, группа 1660 ₽/60 мин (одинаково для профиль/база/ОГЭ). Длительность урока 90 мин, биллинг за 60 мин. Бесплатный пробный. Оплата картой. Договор по запросу.",
-      "anti_cannibalization_note": "Не повторяет /probnyj-urok (там только про пробный). На /tseny - вся сетка тарифов.",
-      "wordstat_files": ["c07-01-repetitor-po-matematike-tsena.md", "c07-02-stoimost-repetitora-po-matematike.md", "c07-03-skolko-stoit-repetitor-po-matematike.md", "c07-04-repetitor-matematiki-nedorogo.md"]
+      "anti_cannibalization_note": "Не повторяет /probnyj-urok (там только про пробный). На /tseny - вся сетка тарифов: инд. 5000 / группа 1660, расчёт курса, условия оплаты, FAQ по ценам.",
+      "wordstat_files": [
+        "c07-01-repetitor-po-matematike-tsena.md",
+        "c07-02-stoimost-repetitora-po-matematike.md",
+        "c07-03-skolko-stoit-repetitor-po-matematike.md",
+        "c07-04-repetitor-matematiki-nedorogo.md"
+      ],
+      "summary": "Страница цен: тарифы (инд. 5000 руб./60 мин., группа 1660 руб./60 мин.), что входит в стоимость (6 блоков), обоснование цены через регалии, сравнительная таблица форматов, расчёт стоимости полного курса, условия оплаты, FAQ (4 вопроса). Уникальный кластер: коммерческий ценовой запрос."
     },
     {
       "url": "/otzyvy",
       "stage": 4,
-      "step_in_plan": "4.8",
-      "status": "planned",
+      "step_in_plan": "4.6",
+      "status": "published",
+      "published_at": "2026-06-21",
       "cluster_number": 8,
       "cluster_name": "Отзывы (эмоциональный фидбек)",
       "main_query": "отзыв репетитору по математике",
       "main_query_frequency": 1765,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "репетитор по математике егэ отзывы (57)",
+        "репетитор онлайн математика отзывы (54)",
+        "хороший отзыв репетитору по математике (169)",
+        "отзывы про репетитора по математике (39)",
+        "отзыв репетитору по математике профильная (26)"
+      ],
       "intent": "trust",
       "page_type": "trust_page",
-      "h1_draft": "Отзывы учеников и родителей",
-      "purpose": "Реальные отзывы. Видео (длинная + короткая ссылки на Я.Диск из data/client.json), текстовые с фото и именем. Каждый отзыв с consent_signed=true. Review Schema + AggregateRating если набёрется >= 5 отзывов с оценкой.",
-      "anti_cannibalization_note": "Не пересекается с /kejsy (отзывы = эмоция и оценка работы; кейсы = цифры результата).",
-      "wordstat_files": ["c08-01-otzyv-repetitoru-po-matematike.md"]
+      "h1": "Отзывы о репетиторе по математике Артёме Чернове",
+      "title": "Отзывы о репетиторе по математике ЕГЭ онлайн | Артём Чернов",
+      "anti_cannibalization_note": "Не пересекается с /kejsy (отзывы = эмоция и доверие; кейсы = цифры результата). Не пересекается с /o-repetitore (там биография и методика, здесь - отзывы и видео). main_query разные.",
+      "wordstat_files": [
+        "c08-01-otzyv-repetitoru-po-matematike.md"
+      ],
+      "schema_types": [
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "schema_note": "AggregateRating пропущен - нет reviews.json с оценками. Добавить когда reviews.json заполнится (>= 5 отзывов с rating).",
+      "summary": "Страница отзывов: видеоотзывы родителей (2 видео на Яндекс.Диск), ссылка на Авито-профиль с текстовыми отзывами, блок цифр ЕГЭ-2026 (56 учеников, средний 86,8), 6 блоков доверия, FAQ (5 вопросов). Без выдуманных текстовых отзывов. Уникальный кластер от /o-repetitore и /kejsy."
     },
     {
       "url": "/kejsy",
       "stage": 4,
-      "step_in_plan": "4.9",
-      "status": "planned",
+      "step_in_plan": "4.7",
+      "status": "published",
+      "published_at": "2026-06-21",
       "cluster_number": 8,
       "cluster_name": "Кейсы (фактические результаты)",
       "main_query": "результаты учеников егэ математика репетитор",
       "main_query_frequency": null,
       "secondary_queries": [
-        "из УТП клиента: 56 учеников в сезоне 2026, средний 86,8, 26 учеников 80+, 16 учеников 90+, 2 стобалльника"
+        "кейсы учеников репетитора по математике",
+        "ученики поступили в мгу нию вшэ математика",
+        "ЕГЭ математика 88 90 98 баллов кейс",
+        "репетитор по математике результат поступление",
+        "из 27 до 88 баллов математика егэ"
       ],
       "intent": "trust",
       "page_type": "trust_page",
-      "h1_draft": "Результаты учеников: с какими баллами поступали",
-      "purpose": "Конкретные истории: имя/инициалы, класс, балл до/после, итоговый балл ЕГЭ, вуз поступления (МГУ, НИУ ВШЭ, МГТУ им. Баумана, НГУ). Все - с consent_signed=true. Чисто доказательство фактом.",
+      "h1": "Результаты учеников ЕГЭ по математике: 3 реальных кейса",
+      "title": "Результаты учеников ЕГЭ по математике | Кейсы | Артём Чернов",
       "anti_cannibalization_note": "Не пересекается с /otzyvy (там эмоции, здесь цифры).",
-      "wordstat_files": []
+      "wordstat_files": [],
+      "schema_types": [
+        "Service",
+        "Review",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "summary": "Три кейса учеников (Соня 88/МГУ, Никита 98/ВШЭ, Антон 92/РАНХиГС) с согласия. Блок цифр ЕГЭ-2026 (56 учеников, ср. 86,8). Секция методики (4 пункта). FAQ (4 вопроса). Уникален от /otzyvy."
     },
     {
       "url": "/voprosy",
       "stage": 4,
-      "step_in_plan": "4.10",
-      "status": "planned",
+      "step_in_plan": "4.8",
+      "status": "published",
+      "published_at": "2026-06-21",
       "cluster_number": 9,
       "cluster_name": "FAQ (типовые вопросы родителей и учеников)",
       "main_query": "репетитор по математике как проходят занятия онлайн",
       "main_query_frequency": null,
       "secondary_queries": [
-        "агрегат: формат, длительность, технические требования, оплата, переносы, пробный, договор, отмена"
+        "как проходят занятия с репетитором по математике онлайн",
+        "частые вопросы репетитор математика",
+        "мини-группа репетитор математика отличие",
+        "пробный урок репетитор математика",
+        "стоимость занятий репетитора математика"
       ],
       "intent": "informational",
       "page_type": "faq",
-      "h1_draft": "Частые вопросы",
-      "purpose": "Полный FAQ из data/faq.json с FAQPage Schema. Закрывает мелкие вопросы родителей: формат, длительность, что нужно (доска), оплата, переносы, что делать на пробном.",
-      "anti_cannibalization_note": "На других страницах могут быть FAQ-блоки на 3-5 вопросов по теме страницы. На /voprosy - полный список со Schema.",
-      "wordstat_files": []
+      "h1": "Частые вопросы о подготовке к ЕГЭ по математике",
+      "title": "Частые вопросы о подготовке к ЕГЭ по математике | Артём Чернов",
+      "schema_types": [
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "anti_cannibalization_note": "На других страницах могут быть FAQ-блоки на 3-5 вопросов по теме страницы. На /voprosy - полный список 17 вопросов со Schema. Уникальный кластер: нет пересечения с /tseny, /o-repetitore, /otzyvy.",
+      "wordstat_files": [],
+      "summary": "Полная FAQ-страница: 17 вопросов в 5 тематических секциях (формат, стоимость, пробный урок, прогресс, техника). FAQPage Schema. Данные из data/faq.json. Внутренние ссылки: /tseny, /kejsy, /o-repetitore, /ege/profil."
     },
     {
       "url": "/kontakty",
       "stage": 4,
-      "step_in_plan": "4.11",
-      "status": "planned",
+      "step_in_plan": "4.9",
+      "status": "published",
+      "published_at": "2026-06-22",
       "cluster_number": 14,
       "cluster_name": "Контакты (навигационный)",
       "main_query": "контакты репетитора математики Артёма",
       "main_query_frequency": null,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "как записаться к репетитору по математике",
+        "Telegram репетитор математика"
+      ],
       "intent": "navigational",
       "page_type": "contact",
-      "h1_draft": "Как связаться",
-      "purpose": "Единственный канал - Telegram @l4gh7. Ссылки на Авито и Profi.ru. Без формы. Без email/телефона (клиент не дал). LocalBusiness Schema (если решим использовать) или Person с contactPoint.",
+      "h1": "Связаться с репетитором по математике Артёмом Черновым",
+      "title": "Контакты репетитора по математике Артёма Чернова | Записаться",
       "anti_cannibalization_note": "Бренд /o-repetitore про личность; /kontakty - только про способы связи.",
-      "wordstat_files": []
+      "wordstat_files": [],
+      "schema_types": [
+        "Person",
+        "ContactPoint",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "summary": "Контактная страница: Telegram @l4gh7 - единственный канал записи. Инструкция что написать в первом сообщении (4 пункта). Ссылка на Авито-профиль с отзывами. Пробный урок бесплатно. FAQ 4 вопроса. Person Schema с contactPoint."
     },
     {
       "url": "/probnyj-urok",
       "stage": 4,
-      "step_in_plan": "4.12",
-      "status": "planned",
+      "step_in_plan": "4.10",
+      "status": "published",
+      "published_at": "2026-06-22",
       "cluster_number": 7,
       "cluster_name": "Пробный урок (транзакц)",
       "main_query": "пробный урок математика",
       "main_query_frequency": 122,
       "secondary_queries": [
-        "бесплатный пробный (Wordstat нет, ловим как LSI)"
+        "бесплатный пробный урок репетитор математика (LSI)",
+        "первое занятие репетитор математика (LSI)",
+        "записаться на пробный урок математика (LSI)"
       ],
       "intent": "transactional",
       "page_type": "trial_landing",
-      "h1_draft": "Бесплатный пробный урок: как проходит и как записаться",
-      "purpose": "Лендинг под холодный трафик. Что обсуждается на пробном (уровень, цели, формат, условия переносов/отмен), сколько идёт, что подготовить ученику, как записаться через Telegram. Один чёткий CTA.",
-      "anti_cannibalization_note": "Не дублирует /tseny (там вся сетка). Здесь - только процесс пробного.",
-      "wordstat_files": ["c07-05-probnyy-urok-matematika.md"]
+      "h1": "Бесплатный пробный урок по математике: как проходит и как записаться",
+      "title": "Бесплатный пробный урок по математике | Записаться | Артём Чернов",
+      "anti_cannibalization_note": "Не дублирует /tseny (там вся сетка). Здесь - только процесс пробного: что обсуждается, что подготовить, как записаться через Telegram.",
+      "wordstat_files": [
+        "c07-05-probnyy-urok-matematika.md"
+      ],
+      "schema_types": [
+        "Service",
+        "Offer",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "summary": "Транзакционный лендинг: что происходит на пробном уроке (4 блока), требования (ноутбук, интернет, микрофон), кто проводит (регалии Артёма), блок цифр ЕГЭ-2026, сравнение форматов инд./группа, 3-шаговая инструкция записи через Telegram, кейсы учеников, FAQ 4 вопроса. Уникален от /tseny и /kontakty."
     },
-
     {
       "url": "/ege/zadaniya",
       "stage": 5,
       "step_in_plan": "5.1",
-      "status": "planned",
+      "status": "published",
       "cluster_number": 10,
       "cluster_name": "Хаб разборов профильных заданий",
       "main_query": "задания егэ математика профиль",
       "main_query_frequency": null,
       "secondary_queries": [
-        "разбор заданий егэ математика (агрегат из 13 seed-файлов c10-*)"
+        "задания первой части егэ математика",
+        "задания второй части егэ математика профиль",
+        "вторая часть профильной математики егэ",
+        "19 заданий профильного егэ",
+        "разбор заданий егэ профильная математика по номерам",
+        "структура профильного егэ математика баллы",
+        "с каких заданий начать подготовку к егэ по математике"
       ],
       "intent": "informational",
       "page_type": "hub",
       "h1_draft": "Разборы всех 19 заданий профильного ЕГЭ по математике",
       "purpose": "Каркас: сетка 19 карточек по заданиям, краткое описание каждого, ссылки на разборы (по мере появления). BreadcrumbList Schema. Внутренняя перелинковка ко всем /ege/zadaniya/[N].",
       "anti_cannibalization_note": "Хаб vs /ege/profil: продуктовый лендинг про услугу, хаб про справочник разборов.",
-      "wordstat_files": ["c10-*"]
+      "wordstat_files": [
+        "c10-*"
+      ],
+      "h1": "Разборы всех 19 заданий профильного ЕГЭ по математике",
+      "title": "Задания профильного ЕГЭ по математике: 19 номеров | Артём Чернов",
+      "created_at": "2026-06-22",
+      "summary": "Хаб-страница: сетка 19 карточек заданий профильного ЕГЭ с описаниями, баллами, уровнями сложности; стратегия подготовки по целевому баллу. Ссылки на разборы /ege/zadaniya/[N] добавятся в Этапе 6."
     },
     {
       "url": "/ege/zadaniya-baza",
       "stage": 5,
       "step_in_plan": "5.2",
-      "status": "planned",
+      "status": "published",
+      "published_at": "2026-06-22",
       "cluster_number": 11,
-      "cluster_name": "Хаб разборов заданий базы",
+      "cluster_name": "Хаб разборов заданий базового ЕГЭ",
       "main_query": "разбор заданий егэ математика база",
-      "main_query_frequency": null,
-      "secondary_queries": [],
+      "main_query_frequency": 12784,
+      "secondary_queries": [
+        "задание 19 егэ математика база (4907)",
+        "20 задание егэ математика база (9257)",
+        "задание 21 егэ математика база (2968)",
+        "разбор егэ математика база (12784)",
+        "разбор егэ по математике база 2026 (1942)",
+        "разбор заданий егэ по математике база 2026 (673)",
+        "как решать задание 20 егэ математика база (751)",
+        "все 21 задания егэ математика база (2968)"
+      ],
       "intent": "informational",
       "page_type": "hub",
-      "h1_draft": "Разборы заданий базового ЕГЭ по математике",
-      "purpose": "Каркас по 21 заданию базы. По мере появления Wordstat - наполнить ссылки на разборы.",
-      "anti_cannibalization_note": "Отдельный экзамен от /ege/zadaniya.",
-      "wordstat_files": ["c11-01-zadanie-19-ege-matematika-baza.md"]
+      "h1": "Разборы всех 21 задания базового ЕГЭ по математике",
+      "title": "Задания базовой математики ЕГЭ: все 21 номер | Артём Чернов",
+      "anti_cannibalization_note": "Отличается от /ege/zadaniya (профиль): другой экзамен, 21 задание vs 19, одна часть vs две, оценки в аттестат vs баллы в вуз. Отличается от /ege/baza (сервисный лендинг): там commercial-интент подготовки, здесь informational-хаб с разборами.",
+      "wordstat_files": [
+        "c11-01-zadanie-19-ege-matematika-baza.md",
+        "c11-02-razbor-ege-matematika-baza.md",
+        "c11-03-20-zadanie-ege-matematika-baza.md",
+        "c11-04-21-zadanie-ege-matematika-baza.md"
+      ],
+      "schema_types": [
+        "ItemList",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "summary": "Хаб-страница: сетка 21 карточки заданий базового ЕГЭ с описаниями и уровнями сложности; шкала оценок 2-5; раздел о самых сложных заданиях (18-21); стратегия по целевой оценке. Ссылки на разборы /ege/zadaniya-baza/[N] добавятся в Этапе 6."
     },
     {
       "url": "/ege/temy",
       "stage": 5,
       "step_in_plan": "5.3",
-      "status": "planned",
+      "status": "published",
+      "published_at": "2026-06-22",
       "cluster_number": 12,
       "cluster_name": "Хаб тем школьной математики",
-      "main_query": "темы егэ математика",
+      "main_query": "темы профильного ЕГЭ по математике",
       "main_query_frequency": null,
       "secondary_queries": [
-        "агрегат из c12-* + дополнительные темы после Wordstat"
+        "логарифмы егэ (20160)",
+        "тригонометрия егэ (17544)",
+        "метод рационализации (31602)",
+        "метод интервалов (29884)",
+        "производная егэ (24950)",
+        "стереометрия егэ (12117)",
+        "планиметрия егэ (8318)",
+        "теория вероятностей егэ (5657)",
+        "показательные уравнения егэ (1405)",
+        "финансовая математика егэ (656)"
       ],
       "intent": "informational",
       "page_type": "hub",
-      "h1_draft": "Темы школьной математики для ЕГЭ",
-      "purpose": "Каркас по темам (логарифмы, тригонометрия, параметры, теория чисел, показательные и т.д.). Ссылки на /ege/temy/[slug]. BreadcrumbList Schema.",
-      "anti_cannibalization_note": "Темы (методы решения) vs Задания (разбор конкретной позиции в ЕГЭ).",
-      "wordstat_files": ["c12-*"]
+      "h1": "Темы профильного ЕГЭ по математике: разборы и теория",
+      "title": "Темы профильного ЕГЭ по математике: разборы | Артём Чернов",
+      "anti_cannibalization_note": "Темы (методы решения по разделам) vs /ege/zadaniya (разбор конкретных номеров). Оба информационные хабы, но разные кластеры: кластер 12 vs кластер 10.",
+      "wordstat_files": [
+        "c12-01-trigonometriya-ege.md",
+        "c12-02-logarifmy-ege.md",
+        "c12-03-pokazatelnye-uravneniya-ege.md",
+        "c12-04-metod-ratsionalizatsii.md",
+        "c12-05-metod-intervalov.md",
+        "c12-06-proizvodnaya-ege.md",
+        "c12-07-stereometriya-ege.md",
+        "c12-08-planimetriya-ege.md",
+        "c12-09-teoriya-veroyatnosti-ege.md",
+        "c12-10-zadachi-na-protsenty-ege.md",
+        "c12-11-funktsii-i-grafiki-ege.md",
+        "c12-12-zadachi-na-dvizhenie-ege.md",
+        "c12-13-tekstovye-zadachi-ege.md",
+        "c12-14-zadachi-na-rabotu-ege.md",
+        "c12-15-delimost-ege.md",
+        "c12-16-pervoobraznaya-ege.md",
+        "c12-17-integraly-ege.md",
+        "c12-18-irratsionalnye-uravneniya-ege.md",
+        "c12-19-finansovaya-matematika-ege.md",
+        "c12-20-kombinatorika-ege.md",
+        "c12-21-uravneniya-s-modulyami-ege.md"
+      ],
+      "schema_types": [
+        "ItemList",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "summary": "Хаб-страница: каталог 21 темы профильного ЕГЭ по 7 разделам (алгебра, методы неравенств, анализ, геометрия, вероятность, прикладные задачи, теория чисел). Каждая тема привязана к заданиям ЕГЭ. Стратегия по целевому баллу (60-70, 80-85, 90+). Ссылки на /ege/temy/[slug] добавятся в Этапе 6."
     },
     {
       "url": "/blog",
       "stage": 5,
       "step_in_plan": "5.4",
-      "status": "planned",
+      "status": "published",
+      "published_at": "2026-06-22",
       "cluster_number": 9,
       "cluster_name": "Хаб блога (лента информационных статей)",
       "main_query": "блог репетитора по математике",
       "main_query_frequency": null,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "как подготовиться к егэ по математике",
+        "план подготовки к егэ по математике",
+        "шкала баллов егэ математика",
+        "советы по подготовке к егэ математика"
+      ],
       "intent": "navigational",
       "page_type": "hub",
-      "h1_draft": "Блог: всё про ЕГЭ и ОГЭ по математике",
-      "purpose": "Лента всех статей блога с пагинацией. По мере появления - категоризация (баллы и шкала, план подготовки, психология, организация).",
-      "anti_cannibalization_note": "Хаб vs отдельные статьи /blog/[slug].",
-      "wordstat_files": ["c09-*"]
+      "h1": "Блог репетитора по математике: подготовка к ЕГЭ",
+      "title": "Блог о ЕГЭ по математике: советы, разборы, стратегии | Артём Чернов",
+      "purpose": "Хаб-страница блога: 4 категории (Баллы и шкала, Стратегия подготовки, Структура ЕГЭ, Советы родителям), превью 8 запланированных статей, ссылки на уже опубликованные разделы (/ege/zadaniya, /ege/temy, /voprosy, /kejsy). Статьи публикуются в Этапе 6.",
+      "anti_cannibalization_note": "Хаб vs отдельные статьи /blog/[slug]. Не пересекается с /voprosy (тот FAQ-формат, этот блог-хаб).",
+      "wordstat_files": [
+        "c09-01-kak-podgotovitsya-k-ege-po-matematike.md",
+        "c09-02-plan-podgotovki-k-ege-po-matematike.md",
+        "c09-04-shkala-ballov-ege-matematika.md"
+      ]
+    },
+    {
+      "url": "/materialy",
+      "stage": 5,
+      "step_in_plan": "5.5",
+      "status": "published",
+      "published_at": "2026-06-22",
+      "cluster_number": 15,
+      "cluster_name": "Материалы (формулы, шпаргалки, справочник)",
+      "main_query": "формулы для ЕГЭ по математике",
+      "main_query_frequency_estimate": 50000,
+      "secondary_queries": [
+        "шпаргалки ЕГЭ математика (53954)",
+        "все формулы для ЕГЭ по математике (4737)",
+        "формулы по заданиям ЕГЭ математика (3982)",
+        "шпаргалка егэ профильная математика (13272)",
+        "шпаргалки егэ математика база (12600)",
+        "какие формулы дают на ЕГЭ по математике (794+793)",
+        "тригонометрические формулы ЕГЭ (608+996)",
+        "формулы векторов ЕГЭ математика (1983)",
+        "справочник по математике ЕГЭ (1430)"
+      ],
+      "intent": "informational",
+      "page_type": "hub",
+      "h1": "Формулы и шпаргалки для ЕГЭ по математике",
+      "title": "Формулы и шпаргалки для ЕГЭ по математике | Артём Чернов",
+      "description": "Все формулы для профильного и базового ЕГЭ по математике: что выдают в КИМ и что учить наизусть. Справочник по заданиям, составленный экспертом ЕГЭ.",
+      "anti_cannibalization_note": "Кластер 15 уникален: /ege/profil и /ege/baza - коммерческие лендинги услуги, не справочники формул. /ege/temy - хаб методических разборов, не формульный справочник. /materialy - быстрый справочник + объяснение что дают в КИМ.",
+      "wordstat_files": [
+        "c15-01-formuly-ege-matematika.md",
+        "c15-02-shpargalki-ege-matematika.md",
+        "c15-03-spravochnik-po-matematike-ege.md"
+      ],
+      "schema_types": [
+        "LearningResource",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "internal_links_from_page": [
+        "/ege/profil",
+        "/ege/baza",
+        "/ege/temy",
+        "/ege/zadaniya",
+        "/o-repetitore"
+      ],
+      "back_links_added": [
+        "/ege/temy (добавлена контекстная ссылка в hero-lead)"
+      ],
+      "summary": "Хаб-страница справочника формул: что выдают в КИМ (4 тригонометрические для профиля, полный справочник для базы), формулы профильного ЕГЭ по заданиям (6 блоков), тригонометрия (6 групп), векторы, перелинковка на /ege/temy/* и /ege/zadaniya/*. FAQ 4 вопроса о КИМ-формулах."
     },
     {
       "url": "/ege/zadaniya/1",
       "stage": 6,
-      "step_in_plan": "6.1.7",
-      "status": "planned",
-      "priority_order_in_stage_6": 7,
+      "step_in_plan": "6.1.1",
+      "status": "published",
+      "published_at": "2026-06-24",
+      "priority_order_in_stage_6": 1,
       "cluster_number": 10,
       "cluster_name": "Разбор задания №1 профильного ЕГЭ",
       "main_query": "1 задание егэ математика профиль",
       "main_query_frequency": 12918,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "егэ по математике 1 задание (8286)",
+        "егэ математика 2026 1 задания (7752)",
+        "1 задание егэ профиль математика 2026 (3320)",
+        "1 задание егэ по профильной математике (2790)",
+        "егэ математика профиль все типы 1 задания (1860)",
+        "математика егэ 1 задание разбор (1823)",
+        "математика егэ 1 задания фипи (1758)",
+        "1 задание егэ математика теория (1683)",
+        "егэ математика 1 задание решение (1237)",
+        "все прототипы 1 задания егэ математика (1102)"
+      ],
       "intent": "informational",
       "page_type": "task_breakdown",
-      "h1_draft": "Задание №1 ЕГЭ профильная математика: разбор и решение",
-      "purpose": "Разбор задачи: формулировка, типы, ход решения с шагами, ошибки, тренировочные. HowTo Schema.",
-      "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c00-05-1-zadanie-ege-matematika-profil.md"]
+      "h1": "Задание 1 ЕГЭ по профильной математике: планиметрия, все типы",
+      "title": "1 задание ЕГЭ математика профиль: разбор типов | Артём Чернов",
+      "anti_cannibalization_note": "Уникальный номер задания. Тема - планиметрия (Часть 1, 1 балл) - полностью отличается от задания 11 (функции), 13 (уравнения, Часть 2), 16 (финансы), 19 (теория чисел).",
+      "wordstat_files": [
+        "c00-05-1-zadanie-ege-matematika-profil.md"
+      ],
+      "schema_types": [
+        "HowTo",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "back_links_added": [
+        "/ege/zadaniya (добавлена ссылка в карточку задания 1 в хабе)"
+      ],
+      "summary": "Разбор задания 1 профиль: планиметрия (четырёхугольники, треугольники, окружности), Часть 1, 1 балл, базовый уровень, 82% выполнения. 3 типа задач, пошаговый пример (ромб 3-4-5), таблица ключевых формул (теорема Пифагора, свойства ромба, вписанный угол), типичные ошибки, FAQ 4 вопроса."
     },
     {
       "url": "/ege/zadaniya/2",
       "stage": 6,
-      "step_in_plan": "6.1.6",
-      "status": "planned",
-      "priority_order_in_stage_6": 6,
+      "step_in_plan": "6.1.2",
+      "status": "published",
+      "published_at": "2026-06-24",
+      "priority_order_in_stage_6": 2,
       "cluster_number": 10,
       "cluster_name": "Разбор задания №2 профильного ЕГЭ",
       "main_query": "2 задание егэ математика",
       "main_query_frequency": 16608,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "2 задания егэ математика профиль (7110)",
+        "задание 2 егэ профильная математика (3418)",
+        "задание 2 части егэ математика (1658)",
+        "задание 2 егэ математика профиль 2026 (1411)",
+        "формулы 2 задание егэ математика профиль (1194)",
+        "все типы 2 задания егэ математика (863)",
+        "2 задание егэ математика векторы (643)",
+        "теория математика егэ 2 задание (735)",
+        "математика разбор 2 задания егэ (675)"
+      ],
       "intent": "informational",
       "page_type": "task_breakdown",
-      "h1_draft": "Задание №2 ЕГЭ профильная математика: разбор и решение",
-      "purpose": "Разбор задачи №2 с шагами. HowTo Schema.",
-      "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c10-12-2-zadanie-ege-matematika.md"]
+      "h1": "Задание 2 ЕГЭ по профильной математике: векторы",
+      "title": "2 задание ЕГЭ математика профиль: векторы, разбор | Артём Чернов",
+      "anti_cannibalization_note": "Уникальный номер задания. Тема векторы не пересекается с задание 1 (планиметрия).",
+      "wordstat_files": [
+        "c10-12-2-zadanie-ege-matematika.md"
+      ],
+      "internal_links_from_page": [
+        "/ege/profil",
+        "/materialy",
+        "/ege/zadaniya",
+        "/ege/zadaniya/1",
+        "/ege/temy",
+        "/o-repetitore"
+      ],
+      "backlinks_added_to": [
+        "/ege/zadaniya (добавлена ссылка в список разборов)"
+      ],
+      "summary": "Разбор задания 2 профиль: векторы (скалярное произведение, координаты, длина, угол), Часть 1, 1 балл, базовый уровень, 93% выполнения. 4 типа задач, пошаговый пример (AB·c = 13), 4 формулы в карточках, 6 типичных ошибок, FAQ 4 вопроса."
     },
     {
       "url": "/ege/zadaniya/5",
@@ -358,25 +635,51 @@
       "h1_draft": "Задание №5 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №5 с шагами. HowTo Schema.",
       "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c10-13-zadanie-5-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-13-zadanie-5-ege-matematika.md"
+      ]
     },
     {
       "url": "/ege/zadaniya/13",
       "stage": 6,
       "step_in_plan": "6.1.1",
-      "status": "planned",
+      "status": "published",
       "priority_order_in_stage_6": 1,
       "cluster_number": 10,
       "cluster_name": "Разбор задания №13 профильного ЕГЭ",
       "main_query": "13 задание егэ математика",
       "main_query_frequency": 27628,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "13 задание ЕГЭ математика профиль (14840)",
+        "13 задание ЕГЭ профильная математика (4708)",
+        "задание 13 ЕГЭ математика 2026 (4317)",
+        "ЕГЭ математика 13 задание баллы (2236)",
+        "решение 13 задания ЕГЭ математика (1489)",
+        "все типы задания 13 ЕГЭ математика (1462)",
+        "сколько баллов 13 задание ЕГЭ (940+927)",
+        "разбор 13 задания ЕГЭ математика профиль (633)",
+        "оформление 13 задания ЕГЭ математика (626)"
+      ],
       "intent": "informational",
       "page_type": "task_breakdown",
       "h1_draft": "Задание №13 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №13 (тригонометрическое уравнение + отбор корней). Шаги, критерии оценки, типичные ошибки. HowTo Schema.",
       "anti_cannibalization_note": "Уникальный номер задания. /ege/temy/trigonometriya покрывает теорию метода, не разбор задачи.",
-      "wordstat_files": ["c10-01-13-zadanie-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-01-13-zadanie-ege-matematika.md"
+      ],
+      "published_at": "2026-06-22",
+      "h1": "Задание 13 ЕГЭ по профильной математике: разбор всех типов",
+      "title": "13 задание ЕГЭ математика профиль: разбор типов | Артём Чернов",
+      "schema_types": [
+        "HowTo",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "back_links_added": [
+        "будет добавлена на /ege/zadaniya (done below)"
+      ],
+      "summary": "Разбор задания 13 профиль: тригонометрические/показательные/логарифмические уравнения с отбором корней. 4 типа, пошаговый пример, критерии 2/1/0 баллов, оформление."
     },
     {
       "url": "/ege/zadaniya/14",
@@ -394,7 +697,9 @@
       "h1_draft": "Задание №14 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №14 (стереометрия). HowTo Schema.",
       "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c10-02-zadanie-14-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-02-zadanie-14-ege-matematika.md"
+      ]
     },
     {
       "url": "/ege/zadaniya/15",
@@ -412,25 +717,37 @@
       "h1_draft": "Задание №15 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №15 (неравенство). HowTo Schema.",
       "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c10-03-15-zadanie-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-03-15-zadanie-ege-matematika.md"
+      ]
     },
     {
       "url": "/ege/zadaniya/16",
       "stage": 6,
-      "step_in_plan": "6.1.2",
-      "status": "planned",
+      "step_in_plan": "6.1.15",
+      "status": "published",
+      "published_at": "2026-06-23",
       "priority_order_in_stage_6": 2,
       "cluster_number": 10,
       "cluster_name": "Разбор задания №16 профильного ЕГЭ",
       "main_query": "16 задание егэ математика",
       "main_query_frequency": 24970,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "16 задание егэ математика профиль (14151)",
+        "все типы 16 задания егэ математика (1259)",
+        "разбор 16 задания егэ математика (1246)",
+        "как решать 16 задание егэ математика (1232)",
+        "16 задание егэ математика баллы (1572)"
+      ],
       "intent": "informational",
       "page_type": "task_breakdown",
-      "h1_draft": "Задание №16 ЕГЭ профильная математика: разбор и решение",
-      "purpose": "Разбор задачи №16 (экономическая задача). HowTo Schema.",
+      "h1": "Задание 16 ЕГЭ по профильной математике: финансовая математика",
+      "title": "16 задание ЕГЭ профиль: финансовая математика | Артём Чернов",
       "anti_cannibalization_note": "Уникальный номер задания. /ege/temy/finansovaya-matematika (когда будет) - про метод.",
-      "wordstat_files": ["c10-04-16-zadanie-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-04-16-zadanie-ege-matematika.md"
+      ],
+      "summary": "Разбор задания 16 профильного ЕГЭ: финансовая математика (кредиты, вклады, оптимальный выбор). 3 типа задач, пошаговый алгоритм таблицы, критерии оценки, типичные ошибки."
     },
     {
       "url": "/ege/zadaniya/17",
@@ -448,7 +765,9 @@
       "h1_draft": "Задание №17 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №17 (планиметрия с доказательством). HowTo Schema.",
       "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c10-05-17-zadanie-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-05-17-zadanie-ege-matematika.md"
+      ]
     },
     {
       "url": "/ege/zadaniya/18",
@@ -466,43 +785,70 @@
       "h1_draft": "Задание №18 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №18 (параметр) - конкретная задача, шаги, критерии. HowTo Schema.",
       "anti_cannibalization_note": "/ege/temy/parametry - метод и теория параметров вообще; /ege/zadaniya/18 - разбор именно задачи №18 ЕГЭ. Главные ключи разные: '18 задание егэ математика' vs 'параметр егэ'.",
-      "wordstat_files": ["c10-06-18-zadanie-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-06-18-zadanie-ege-matematika.md"
+      ]
     },
     {
       "url": "/ege/zadaniya/19",
       "stage": 6,
-      "step_in_plan": "6.1.3",
-      "status": "planned",
+      "step_in_plan": "6.1.18",
+      "status": "published",
+      "published_at": "2026-06-23",
       "priority_order_in_stage_6": 3,
       "cluster_number": 10,
       "cluster_name": "Разбор задания №19 профильного ЕГЭ",
       "main_query": "19 задание егэ математика",
       "main_query_frequency": 23776,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "задания 19 егэ математика профиль (11369)",
+        "19 задание егэ математика баллы (3214)",
+        "как решать 19 задание егэ математика (1654)",
+        "19 задание егэ математика карточки (1476)",
+        "разбор 19 задания егэ математика (897)",
+        "19 задание егэ математика критерии (784)",
+        "теория чисел егэ (1761)"
+      ],
       "intent": "informational",
       "page_type": "task_breakdown",
-      "h1_draft": "Задание №19 ЕГЭ профильная математика: разбор и решение",
-      "purpose": "Разбор задачи №19 (теория чисел) - конкретная задача, шаги, типы, критерии. HowTo Schema.",
+      "h1": "Задание 19 ЕГЭ по профильной математике: разбор и алгоритм решения",
+      "title": "19 задание ЕГЭ профиль: теория чисел - разбор | Артём Чернов",
+      "purpose": "Разбор задачи №19 (теория чисел): 3 подзадачи а/б/в, типы задач с карточками, алгоритм доказательств, критерии, типичные ошибки. HowTo + FAQPage Schema.",
       "anti_cannibalization_note": "/ege/temy/teoriya-chisel - метод; /ege/zadaniya/19 - разбор именно задачи №19.",
-      "wordstat_files": ["c10-07-19-zadanie-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-07-19-zadanie-ege-matematika.md",
+        "c10-09-teoriya-chisel-ege.md"
+      ],
+      "summary": "Разбор задания 19 профильного ЕГЭ по математике: теория чисел, структура подзадач а/б/в, классический тип с карточками, теория делимости, алгоритм доказательств, критерии и типичные ошибки."
     },
     {
       "url": "/ege/zadaniya/3",
       "stage": 6,
-      "step_in_plan": "6.1.11",
-      "status": "planned",
+      "step_in_plan": "6.1.3",
+      "status": "published",
+      "published_at": "2026-06-24",
       "priority_order_in_stage_6": 6,
       "cluster_number": 10,
       "cluster_name": "Разбор задания №3 профильного ЕГЭ",
       "main_query": "3 задание егэ математика",
       "main_query_frequency": 22730,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "3 задание егэ математика профиль (12167)",
+        "задание 3 егэ математика 2026 (4280)",
+        "3 задание егэ математика профиль формулы (3701)",
+        "все типы 3 задания егэ математика (1136)",
+        "прототипы задания 3 егэ математика (733)"
+      ],
       "intent": "informational",
       "page_type": "task_breakdown",
-      "h1_draft": "Задание №3 ЕГЭ профильная математика: разбор и решение",
-      "purpose": "Разбор задачи №3 с шагами. HowTo Schema. Добавлено по партии 2 Wordstat.",
-      "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c10-16-3-zadanie-ege-matematika.md"]
+      "h1": "Задание 3 ЕГЭ по профильной математике: стереометрия",
+      "title": "3 задание ЕГЭ математика профиль: стереометрия | Артём Чернов",
+      "purpose": "Разбор задания 3 профильного ЕГЭ: стереометрия (объёмы и площади тел). Формулы для 7 тел (куб, параллелепипед, призма, пирамида, цилиндр, конус, шар), 4 типа задач, пошаговый разбор примера, типичные ошибки. HowTo Schema. Уникально: фокус на ошибках при выборе формулы, сравнение заданий 3 и 14.",
+      "anti_cannibalization_note": "Уникальный номер задания. Стереометрия только здесь (задание 3) и в /ege/zadaniya/14 (другой уровень).",
+      "wordstat_files": [
+        "c10-16-3-zadanie-ege-matematika.md"
+      ],
+      "summary": "Разбор задания 3 профильного ЕГЭ: стереометрия. Формулы объёмов и поверхностей 7 тел, 4 типа задач (объём, поверхность, диагональ, подобие), разбор примера с параллелепипедом, 6 типичных ошибок, сравнение с заданием 14."
     },
     {
       "url": "/ege/zadaniya/4",
@@ -520,7 +866,9 @@
       "h1_draft": "Задание №4 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №4 с шагами. HowTo Schema. Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c10-21-4-zadanie-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-21-4-zadanie-ege-matematika.md"
+      ]
     },
     {
       "url": "/ege/zadaniya/6",
@@ -538,7 +886,9 @@
       "h1_draft": "Задание №6 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №6 с шагами. HowTo Schema. Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c10-22-6-zadanie-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-22-6-zadanie-ege-matematika.md"
+      ]
     },
     {
       "url": "/ege/zadaniya/7",
@@ -556,7 +906,9 @@
       "h1_draft": "Задание №7 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №7 с шагами. HowTo Schema. Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c10-19-7-zadanie-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-19-7-zadanie-ege-matematika.md"
+      ]
     },
     {
       "url": "/ege/zadaniya/8",
@@ -574,7 +926,9 @@
       "h1_draft": "Задание №8 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №8 (работа с производной). HowTo Schema. Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "/ege/temy/proizvodnaya - метод; /ege/zadaniya/8 - разбор именно задачи №8 ЕГЭ.",
-      "wordstat_files": ["c10-15-zadanie-8-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-15-zadanie-8-ege-matematika.md"
+      ]
     },
     {
       "url": "/ege/zadaniya/9",
@@ -592,7 +946,9 @@
       "h1_draft": "Задание №9 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №9 с шагами. HowTo Schema. Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c10-20-9-zadanie-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-20-9-zadanie-ege-matematika.md"
+      ]
     },
     {
       "url": "/ege/zadaniya/10",
@@ -610,25 +966,39 @@
       "h1_draft": "Задание №10 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №10 с шагами. HowTo Schema. Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c10-17-10-zadanie-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-17-10-zadanie-ege-matematika.md"
+      ]
     },
     {
       "url": "/ege/zadaniya/11",
       "stage": 6,
-      "step_in_plan": "6.1.2",
-      "status": "planned",
+      "step_in_plan": "6.1.11",
+      "status": "published",
+      "published_at": "2026-06-23",
       "priority_order_in_stage_6": 2,
       "cluster_number": 10,
       "cluster_name": "Разбор задания №11 профильного ЕГЭ",
       "main_query": "11 задание егэ математика",
       "main_query_frequency": 26741,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "11 задание егэ математика профиль (11410)",
+        "все типы 11 задания егэ математика (2197)",
+        "задание 11 егэ профиль математика 2026 (1593)",
+        "разбор 11 задания егэ математика профиль (769)",
+        "11 задание егэ математика шпаргалка (705)",
+        "как решить 11 задание егэ математика профиль (874)"
+      ],
       "intent": "informational",
       "page_type": "task_breakdown",
-      "h1_draft": "Задание №11 ЕГЭ профильная математика: разбор и решение",
-      "purpose": "Разбор задачи №11 (исследование функции). HowTo Schema. Добавлено по партии 2 Wordstat. Один из топ-2 заданий по частоте после партии 2.",
-      "anti_cannibalization_note": "Уникальный номер задания. /ege/temy/funktsii-i-grafiki - метод исследования функций; /ege/zadaniya/11 - разбор задачи.",
-      "wordstat_files": ["c10-14-11-zadanie-ege-matematika.md"]
+      "h1": "Задание 11 ЕГЭ по профильной математике: разбор графиков функций",
+      "title": "11 задание ЕГЭ математика профиль: графики функций | Артём Чернов",
+      "purpose": "Разбор задачи №11 профильного ЕГЭ: графики функций (парабола, гипербола, тригонометрия, показательная, логарифм, модуль). 1 балл, Часть 1. HowTo Schema + FAQPage. Добавлено по партии 2 Wordstat.",
+      "anti_cannibalization_note": "Уникальный номер задания. /ege/temy/funktsii-i-grafiki (не создана) - метод функций вообще; /ege/zadaniya/11 - разбор именно задачи №11 профиля. /ege/zadaniya-baza/11 - задание №11 базы (стереометрия) - другой экзамен.",
+      "wordstat_files": [
+        "c10-14-11-zadanie-ege-matematika.md"
+      ],
+      "summary": "Разбор задания 11 профильного ЕГЭ: 6 типов графиков функций, пошаговый пример с параболой, типичные ошибки, FAQ. Отличается от /ege/zadaniya/13 темой (графики vs уравнения) и баллом (1 vs 2)."
     },
     {
       "url": "/ege/zadaniya/12",
@@ -646,9 +1016,10 @@
       "h1_draft": "Задание №12 ЕГЭ профильная математика: разбор и решение",
       "purpose": "Разбор задачи №12 с шагами. HowTo Schema. Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "Уникальный номер задания.",
-      "wordstat_files": ["c10-18-12-zadanie-ege-matematika.md"]
+      "wordstat_files": [
+        "c10-18-12-zadanie-ege-matematika.md"
+      ]
     },
-
     {
       "url": "/ege/temy/parametry",
       "stage": 6,
@@ -665,43 +1036,68 @@
       "h1_draft": "Параметры в ЕГЭ по математике: методы и приёмы",
       "purpose": "Теория и методы: графический метод, аналитический, метод областей. Примеры разных типов. Ссылка на разбор задачи №18 в конце.",
       "anti_cannibalization_note": "Метод vs /ege/zadaniya/18 (конкретная задача).",
-      "wordstat_files": ["c10-08-parametr-ege.md"]
+      "wordstat_files": [
+        "c10-08-parametr-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/logarifmy",
       "stage": 6,
-      "step_in_plan": "6.3.2",
-      "status": "planned",
+      "step_in_plan": "6.3.3",
+      "status": "published",
+      "published_at": "2026-06-23",
       "priority_order_in_stage_6_topics": 2,
       "cluster_number": 12,
       "cluster_name": "Тема: логарифмы",
       "main_query": "логарифмы егэ",
       "main_query_frequency": 20160,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "егэ математика логарифмы (5878)",
+        "логарифмы задания егэ (5152)",
+        "логарифмы егэ профиль (4509)",
+        "свойства логарифмов для егэ (3385)",
+        "формулы логарифмов для егэ (1848)",
+        "логарифмы егэ 2026 (1561)"
+      ],
       "intent": "informational",
       "page_type": "topic_explainer",
-      "h1_draft": "Логарифмы в ЕГЭ по математике: свойства, уравнения, неравенства",
-      "purpose": "Теория, свойства, типичные приёмы в задачах ЕГЭ, разбор 3-5 типовых задач.",
-      "anti_cannibalization_note": "Уникальная тема.",
-      "wordstat_files": ["c12-02-logarifmy-ege.md"]
+      "h1": "Логарифмы в ЕГЭ по математике: свойства, уравнения, неравенства",
+      "title": "Логарифмы в ЕГЭ по математике: свойства и уравнения | Артём Чернов",
+      "purpose": "Определение, 8 свойств логарифмов, три метода решения уравнений, правило неравенств. Разбор задания 13 с ОДЗ. Ссылки на метод рационализации и метод интервалов.",
+      "anti_cannibalization_note": "Уникальная тема. Не пересекается с /ege/zadaniya/13 (там конкретное задание), с metod-ratsionalizatsii (там метод для неравенств) и metod-intervalov (там алгоритм).",
+      "wordstat_files": [
+        "c12-02-logarifmy-ege.md"
+      ],
+      "summary": "Тема логарифмов для ЕГЭ: определение + ОДЗ, таблица 8 свойств, три метода решения уравнений с разбором примера задания 13, правило монотонности для неравенств, типичные ошибки."
     },
     {
       "url": "/ege/temy/trigonometriya",
       "stage": 6,
-      "step_in_plan": "6.3.3",
-      "status": "planned",
-      "priority_order_in_stage_6_topics": 3,
+      "step_in_plan": "6.3.4",
+      "status": "published",
+      "published_at": "2026-06-23",
+      "priority_order_in_stage_6_topics": 4,
       "cluster_number": 12,
       "cluster_name": "Тема: тригонометрия",
       "main_query": "тригонометрия егэ",
       "main_query_frequency": 17544,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "формулы тригонометрии для егэ (4146)",
+        "тригонометрия задания егэ (4491)",
+        "тригонометрия 7 задание егэ (1976)",
+        "тригонометрия егэ 13 (1368)",
+        "тригонометрия егэ профиль 2026 (1350)"
+      ],
       "intent": "informational",
       "page_type": "topic_explainer",
-      "h1_draft": "Тригонометрия в ЕГЭ по математике: формулы и методы решения",
-      "purpose": "Формулы, основные виды уравнений, отбор корней, типичные приёмы. Ссылка на разбор задачи №13.",
-      "anti_cannibalization_note": "Метод vs /ege/zadaniya/13 (задача).",
-      "wordstat_files": ["c12-01-trigonometriya-ege.md"]
+      "h1": "Тригонометрия в ЕГЭ по математике: формулы и уравнения",
+      "title": "Тригонометрия в ЕГЭ по математике: формулы и уравнения | Артём Чернов",
+      "description": "Тригонометрия в ЕГЭ по профильной математике: формулы, таблица значений, виды уравнений и отбор корней из промежутка. Эксперт ЕГЭ Артём Чернов.",
+      "anti_cannibalization_note": "Теория тригонометрии vs /ege/zadaniya/13 (разбор конкретной задачи). Таблица значений vs /materialy (общий справочник формул).",
+      "wordstat_files": [
+        "c12-01-trigonometriya-ege.md"
+      ],
+      "summary": "Тема тригонометрии для ЕГЭ: 5 групп обязательных формул, таблица значений sin/cos/tg/ctg для 9 угловых точек, три вида стандартных уравнений с формулами общего решения, алгоритм отбора корней методом двойного неравенства с разбором примера."
     },
     {
       "url": "/ege/temy/teoriya-chisel",
@@ -719,7 +1115,9 @@
       "h1_draft": "Теория чисел в ЕГЭ по математике: делимость, остатки, методы",
       "purpose": "Теория делимости, простые числа, метод остатков, приёмы для №19. Ссылка на разбор задачи №19.",
       "anti_cannibalization_note": "Метод vs /ege/zadaniya/19 (задача).",
-      "wordstat_files": ["c10-09-teoriya-chisel-ege.md"]
+      "wordstat_files": [
+        "c10-09-teoriya-chisel-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/pokazatelnye-uravneniya",
@@ -737,61 +1135,125 @@
       "h1_draft": "Показательные уравнения в ЕГЭ по математике",
       "purpose": "Виды показательных уравнений, замены, приёмы, типовые задачи.",
       "anti_cannibalization_note": "Уникальная тема.",
-      "wordstat_files": ["c12-03-pokazatelnye-uravneniya-ege.md"]
+      "wordstat_files": [
+        "c12-03-pokazatelnye-uravneniya-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/metod-ratsionalizatsii",
       "stage": 6,
       "step_in_plan": "6.3.6",
-      "status": "planned",
+      "status": "published",
+      "published_at": "2026-06-23",
       "priority_order_in_stage_6_topics": 1,
       "cluster_number": 12,
       "cluster_name": "Тема: метод рационализации",
       "main_query": "метод рационализации",
       "main_query_frequency": 31602,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "метод рационализации неравенств (6523)",
+        "метод рационализации логарифмических (5109)",
+        "метод рационализации логарифмических неравенств (4565)",
+        "методы рационализации егэ (3757)",
+        "егэ математика метод рационализации (1956)",
+        "метод рационализации логарифмов (1935)",
+        "методы рационализации егэ профиль (1610)",
+        "метод рационализации формулы (1394)",
+        "метод рационализации математика профиль (1032)",
+        "метод рационализации 15 задание (564)"
+      ],
       "intent": "informational",
       "page_type": "topic_explainer",
-      "h1_draft": "Метод рационализации в ЕГЭ по математике",
-      "purpose": "Теория и применение метода рационализации в неравенствах (логарифмических, показательных, иррациональных). Партия 2 показала: это топ-1 темы по частоте.",
-      "anti_cannibalization_note": "Уникальная тема. Тесно связана с /ege/zadaniya/15 (неравенства).",
-      "wordstat_files": ["c12-04-metod-ratsionalizatsii.md"]
+      "h1": "Метод рационализации в ЕГЭ по профильной математике",
+      "title": "Метод рационализации в ЕГЭ по математике | Артём Чернов",
+      "anti_cannibalization_note": "Уникальная тема. Тесно связана с /ege/zadaniya/15 (неравенства). /ege/temy/metod-intervalov - смежная тема, другой метод.",
+      "wordstat_files": [
+        "c12-04-metod-ratsionalizatsii.md"
+      ],
+      "schema_types": [
+        "LearningResource",
+        "HowTo",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "back_links_added": [
+        "/ege/temy (карточка темы теперь ссылается на страницу)"
+      ],
+      "summary": "Страница-разбор метода рационализации: определение, таблица 5 формул замены (log vs 0, log vs log, переменное основание, показательное vs 1, показательное vs показательное), 3 примера с пошаговым решением (log с основанием >1, log с основанием <1, показательное), алгоритм из 5 шагов для задания 15, типичные ошибки (4 пункта), E-E-A-T блок Артёма, FAQ 5 вопросов. Шаблон серии /ege/temy/[slug]."
     },
     {
       "url": "/ege/temy/metod-intervalov",
       "stage": 6,
       "step_in_plan": "6.3.7",
-      "status": "planned",
+      "status": "published",
+      "created_at": "2026-06-23",
       "priority_order_in_stage_6_topics": 2,
       "cluster_number": 12,
       "cluster_name": "Тема: метод интервалов",
       "main_query": "метод интервалов",
       "main_query_frequency": 29884,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "неравенства методом интервалов",
+        "решение неравенств методом интервалов",
+        "метод интервалов ЕГЭ",
+        "обобщённый метод интервалов",
+        "метод интервалов алгоритм",
+        "выколотая точка метод интервалов"
+      ],
       "intent": "informational",
       "page_type": "topic_explainer",
-      "h1_draft": "Метод интервалов: как решать неравенства",
-      "purpose": "Метод интервалов: принцип, типы неравенств, обобщённый метод. Партия 2: топ-2 тем по частоте.",
-      "anti_cannibalization_note": "Уникальная тема. Связана с /ege/zadaniya/15 (неравенства).",
-      "wordstat_files": ["c12-05-metod-intervalov.md"]
+      "h1": "Метод интервалов для решения неравенств в ЕГЭ по математике",
+      "title": "Метод интервалов: решение неравенств в ЕГЭ | Артём Чернов",
+      "description": "Метод интервалов для задания 15 профильного ЕГЭ: алгоритм, примеры с рациональными и дробными неравенствами, обобщённый метод. Эксперт ЕГЭ Артём Чернов.",
+      "anti_cannibalization_note": "Уникальная тема. Связана с /ege/zadaniya/15 (неравенства). /ege/temy/metod-ratsionalizatsii - смежная тема, другой метод. Разные главные запросы, нет пересечения.",
+      "wordstat_files": [
+        "c12-05-metod-intervalov.md"
+      ],
+      "schema_types": [
+        "LearningResource",
+        "HowTo",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "back_links_added": [
+        "/ege/temy (publishedTopicSlugs обновлён, карточка стала ссылкой)",
+        "/ege/temy/metod-ratsionalizatsii (контекстная ссылка 'методом интервалов' в секции 1)"
+      ],
+      "summary": "Страница-разбор метода интервалов: где применяется в ЕГЭ (задание 15 + 13), 4-шаговый алгоритм (центральный блок, поставлен раньше примеров в отличие от metod-ratsionalizatsii), 3 примера (простое рациональное, дробно-рациональное с выколотой точкой, обобщённый метод с кратным корнем чётной кратности), типичные ошибки (4 штуки), E-E-A-T блок Артёма, FAQ 5 вопросов."
     },
     {
       "url": "/ege/temy/proizvodnaya",
       "stage": 6,
-      "step_in_plan": "6.3.8",
-      "status": "planned",
+      "step_in_plan": "6.3.2",
+      "status": "published",
+      "created_at": "2026-06-23",
       "priority_order_in_stage_6_topics": 4,
       "cluster_number": 12,
       "cluster_name": "Тема: производная (внимание: размытие с русским языком)",
       "main_query": "производная егэ",
       "main_query_frequency": 24950,
-      "secondary_queries": [],
+      "secondary_queries": [
+        "производные задания егэ",
+        "производные егэ математика",
+        "график производной егэ",
+        "производные егэ математика профиль",
+        "производная егэ 8",
+        "производная егэ 12",
+        "таблица производных для егэ"
+      ],
       "intent": "informational",
       "page_type": "topic_explainer",
-      "h1_draft": "Производная в ЕГЭ по математике: правила, таблица, применение",
-      "purpose": "Теория производной, таблица, правила дифференцирования, применение в заданиях 8 и 12 ЕГЭ. ВНИМАНИЕ: в Wordstat-выгрузке значимая часть хвостов - «производные предлоги» (русский язык). На странице делать чёткий H1 про математику и оговорку в начале. См. c12-06-proizvodnaya-ege.md → Заметки.",
+      "h1": "Производная в ЕГЭ по профильной математике: теория и задания",
+      "title": "Производная в ЕГЭ по математике: задания 8, 9 и 12 | Артём Чернов",
+      "description": "Производная в профильном ЕГЭ по математике: задания 8, 9 и 12, таблица формул, правила дифференцирования, анализ графика. Эксперт ЕГЭ Артём Чернов.",
+      "purpose": "Теория производной: таблица 12 формул, 5 правил дифференцирования (с акцентом на цепное правило), алгоритм исследования функции (5 шагов с примером f(x)=x3-3x+2), разбор заданий 8, 9 и 12 ЕГЭ, типичные ошибки, FAQ 4 вопроса.",
       "anti_cannibalization_note": "/ege/zadaniya/8 и /ege/zadaniya/12 - разбор задач, где применяется. /ege/temy/proizvodnaya - теория метода.",
-      "wordstat_files": ["c12-06-proizvodnaya-ege.md"]
+      "schema_types": ["LearningResource", "HowTo", "FAQPage", "BreadcrumbList"],
+      "back_links_added": ["/ege/temy (publishedTopicSlugs)", "/ege/zadaniya"],
+      "wordstat_files": [
+        "c12-06-proizvodnaya-ege.md"
+      ],
+      "summary": "Страница-разбор темы производная: задания 8, 9 и 12 ЕГЭ профиль. Таблица 12 производных, 5 правил дифференцирования с примерами (цепное правило выделено), 5-шаговый алгоритм исследования функции с разбором f(x)=x3-3x+2, 5 типичных ошибок, FAQ 4 вопроса. Учтено размытие хвостов с русским языком (производные предлоги) - H1 чётко на математику."
     },
     {
       "url": "/ege/temy/stereometriya",
@@ -809,7 +1271,9 @@
       "h1_draft": "Стереометрия в ЕГЭ по математике: теория и методы",
       "purpose": "Стереометрия для ЕГЭ: основные тела, объёмы, площади, теоремы, методы решения. Применение в задаче №14.",
       "anti_cannibalization_note": "/ege/zadaniya/14 - разбор задачи стереометрии. /ege/temy/stereometriya - общая теория.",
-      "wordstat_files": ["c12-07-stereometriya-ege.md"]
+      "wordstat_files": [
+        "c12-07-stereometriya-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/planimetriya",
@@ -827,7 +1291,9 @@
       "h1_draft": "Планиметрия в ЕГЭ по математике: теоремы и приёмы",
       "purpose": "Планиметрия для ЕГЭ: треугольники, окружности, четырёхугольники, теоремы, методы. Применение в заданиях 1 и 17.",
       "anti_cannibalization_note": "/ege/zadaniya/17 - задача планиметрии с доказательством. /ege/temy/planimetriya - общая теория.",
-      "wordstat_files": ["c12-08-planimetriya-ege.md"]
+      "wordstat_files": [
+        "c12-08-planimetriya-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/teoriya-veroyatnostey",
@@ -845,7 +1311,9 @@
       "h1_draft": "Теория вероятностей в ЕГЭ по математике",
       "purpose": "Классическое определение, условные вероятности, формула полной вероятности, формула Бернулли. Применение в задаче №5.",
       "anti_cannibalization_note": "/ege/zadaniya/5 - разбор задачи. /ege/temy/teoriya-veroyatnostey - теория.",
-      "wordstat_files": ["c12-09-teoriya-veroyatnosti-ege.md"]
+      "wordstat_files": [
+        "c12-09-teoriya-veroyatnosti-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/zadachi-na-protsenty",
@@ -863,7 +1331,9 @@
       "h1_draft": "Задачи на проценты в ЕГЭ по математике",
       "purpose": "Типы задач на проценты, формулы, типичные приёмы, разборы. Применение в задачах базы и в задаче №16 (экономическая) профиля.",
       "anti_cannibalization_note": "/ege/zadaniya/16 - экономическая задача с процентами. /ege/temy/finansovaya-matematika - финансовая математика как метод. /ege/temy/zadachi-na-protsenty - общий обзор задач на проценты.",
-      "wordstat_files": ["c12-10-zadachi-na-protsenty-ege.md"]
+      "wordstat_files": [
+        "c12-10-zadachi-na-protsenty-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/funktsii-i-grafiki",
@@ -881,7 +1351,9 @@
       "h1_draft": "Функции и графики в ЕГЭ по математике",
       "purpose": "Свойства функций, исследование, построение графиков, преобразования. Применение в задачах 7 и 11.",
       "anti_cannibalization_note": "/ege/zadaniya/7 (график функции) и /ege/zadaniya/11 (исследование функции) - задачи; /ege/temy/funktsii-i-grafiki - теория.",
-      "wordstat_files": ["c12-11-funktsii-i-grafiki-ege.md"]
+      "wordstat_files": [
+        "c12-11-funktsii-i-grafiki-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/zadachi-na-dvizhenie",
@@ -899,7 +1371,9 @@
       "h1_draft": "Задачи на движение в ЕГЭ по математике",
       "purpose": "Типы задач на движение (встречное, в одну сторону, по реке, по кругу), формулы, приёмы.",
       "anti_cannibalization_note": "/ege/temy/tekstovye-zadachi - обзор всех типов; /ege/temy/zadachi-na-dvizhenie - узко про движение.",
-      "wordstat_files": ["c12-12-zadachi-na-dvizhenie-ege.md"]
+      "wordstat_files": [
+        "c12-12-zadachi-na-dvizhenie-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/tekstovye-zadachi",
@@ -917,7 +1391,9 @@
       "h1_draft": "Текстовые задачи в ЕГЭ по математике: типы и методы",
       "purpose": "Обзор всех типов текстовых задач: движение, работа, проценты, смеси, сплавы. Общий подход через таблицу/уравнение.",
       "anti_cannibalization_note": "Это хаб для подтем (/zadachi-na-dvizhenie, /zadachi-na-rabotu, /zadachi-na-protsenty). Главный ключ «текстовые задачи егэ» - общий обзор.",
-      "wordstat_files": ["c12-13-tekstovye-zadachi-ege.md"]
+      "wordstat_files": [
+        "c12-13-tekstovye-zadachi-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/zadachi-na-rabotu",
@@ -935,7 +1411,9 @@
       "h1_draft": "Задачи на работу в ЕГЭ по математике",
       "purpose": "Типы задач на совместную работу, формулы, приёмы.",
       "anti_cannibalization_note": "/ege/temy/tekstovye-zadachi - общий обзор; /ege/temy/zadachi-na-rabotu - узко.",
-      "wordstat_files": ["c12-14-zadachi-na-rabotu-ege.md"]
+      "wordstat_files": [
+        "c12-14-zadachi-na-rabotu-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/delimost",
@@ -953,7 +1431,9 @@
       "h1_draft": "Делимость в ЕГЭ по математике: признаки и методы",
       "purpose": "Признаки делимости, НОД/НОК, простые/составные, метод остатков. Базовая теория для задачи №19.",
       "anti_cannibalization_note": "/ege/temy/teoriya-chisel - расширенная теория для задачи №19. /ege/temy/delimost - узкая тема делимости (часть теории чисел). Пересечение допустимо, разводим H1 и фокусом материала.",
-      "wordstat_files": ["c12-15-delimost-ege.md"]
+      "wordstat_files": [
+        "c12-15-delimost-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/pervoobraznaya",
@@ -971,7 +1451,9 @@
       "h1_draft": "Первообразная в ЕГЭ по математике",
       "purpose": "Определение, таблица первообразных, формула Ньютона-Лейбница, типичные задачи.",
       "anti_cannibalization_note": "/ege/temy/integraly и /ege/temy/proizvodnaya - смежные темы. Здесь - про первообразную как операцию, обратную к производной.",
-      "wordstat_files": ["c12-16-pervoobraznaya-ege.md"]
+      "wordstat_files": [
+        "c12-16-pervoobraznaya-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/integraly",
@@ -989,7 +1471,9 @@
       "h1_draft": "Определённые интегралы в ЕГЭ по математике",
       "purpose": "Определённый интеграл, геометрический смысл (площадь), формула Ньютона-Лейбница, методы вычисления.",
       "anti_cannibalization_note": "/ege/temy/pervoobraznaya - теория первообразной; /ege/temy/integraly - про определённые интегралы и их применение.",
-      "wordstat_files": ["c12-17-integraly-ege.md"]
+      "wordstat_files": [
+        "c12-17-integraly-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/irratsionalnye-uravneniya",
@@ -1007,7 +1491,9 @@
       "h1_draft": "Иррациональные уравнения в ЕГЭ по математике",
       "purpose": "Методы решения, проверка корней, типичные ошибки.",
       "anti_cannibalization_note": "Уникальная тема.",
-      "wordstat_files": ["c12-18-irratsionalnye-uravneniya-ege.md"]
+      "wordstat_files": [
+        "c12-18-irratsionalnye-uravneniya-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/finansovaya-matematika",
@@ -1025,7 +1511,9 @@
       "h1_draft": "Финансовая математика в ЕГЭ по математике",
       "purpose": "Простые и сложные проценты, кредиты, вклады, схемы платежей. Применение в задаче №16.",
       "anti_cannibalization_note": "/ege/zadaniya/16 - разбор экономической задачи. /ege/temy/zadachi-na-protsenty - общий обзор процентных задач. /ege/temy/finansovaya-matematika - узко про финансовую математику (кредиты, вклады, схемы).",
-      "wordstat_files": ["c12-19-finansovaya-matematika-ege.md"]
+      "wordstat_files": [
+        "c12-19-finansovaya-matematika-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/kombinatorika",
@@ -1043,7 +1531,9 @@
       "h1_draft": "Комбинаторика в ЕГЭ по математике",
       "purpose": "Перестановки, размещения, сочетания. База для теории вероятностей.",
       "anti_cannibalization_note": "/ege/temy/teoriya-veroyatnostey - применение комбинаторики; /ege/temy/kombinatorika - базовая теория.",
-      "wordstat_files": ["c12-20-kombinatorika-ege.md"]
+      "wordstat_files": [
+        "c12-20-kombinatorika-ege.md"
+      ]
     },
     {
       "url": "/ege/temy/uravneniya-s-modulyami",
@@ -1061,26 +1551,37 @@
       "h1_draft": "Уравнения с модулем в ЕГЭ по математике",
       "purpose": "Методы раскрытия модуля, типы уравнений и неравенств с модулем. На пороге частоты - оценить после первой волны, нужна ли страница.",
       "anti_cannibalization_note": "Уникальная тема. Низкая частота (130) - кандидат на пересмотр после первой волны.",
-      "wordstat_files": ["c12-21-uravneniya-s-modulyami-ege.md"]
+      "wordstat_files": [
+        "c12-21-uravneniya-s-modulyami-ege.md"
+      ]
     },
-
     {
       "url": "/blog/skolko-ballov-ege-matematika-profil",
       "stage": 6,
       "step_in_plan": "6.2.1",
-      "status": "planned",
+      "status": "published",
+      "published_at": "2026-06-23",
       "priority_order_in_stage_6_blog": 1,
       "cluster_number": 9,
       "cluster_name": "Блог: сколько баллов нужно на ЕГЭ профиль",
       "main_query": "сколько баллов егэ математика профиль",
       "main_query_frequency": 19538,
-      "secondary_queries": [],
+      "h1": "Сколько баллов нужно на ЕГЭ по профильной математике: пороги и шкала",
+      "title": "Сколько баллов нужно на ЕГЭ профиль математика | Артём Чернов",
+      "secondary_queries": [
+        "сколько баллов за задания егэ математика",
+        "сколько нужно баллов на егэ по математике",
+        "первая часть егэ по математике сколько баллов",
+        "минимальный балл егэ профиль",
+        "шкала баллов егэ математика профиль"
+      ],
       "intent": "informational",
       "page_type": "blog_article",
-      "h1_draft": "Сколько баллов нужно на ЕГЭ профильная математика: пороги и шкала",
-      "purpose": "Минимальный порог, средние баллы для бюджета по типовым вузам (МГУ, ВШЭ, Бауманка), как считается первичный/вторичный балл. Article Schema.",
+      "purpose": "Минимальный порог для аттестата (27) и вузов (40), разбаловка по 19 заданиям, как считается первичный/вторичный балл, ориентиры для топ-вузов. Article Schema.",
       "anti_cannibalization_note": "Отдельная статья от /blog/shkala-ballov-ege-matematika (та про механизм перевода, эта про целевые баллы).",
-      "wordstat_files": ["c00-04-skolko-ballov-ege-matematika-profil.md"]
+      "wordstat_files": [
+        "c00-04-skolko-ballov-ege-matematika-profil.md"
+      ]
     },
     {
       "url": "/blog/demoversiya-ege-matematika-2026",
@@ -1098,7 +1599,9 @@
       "h1_draft": "Демоверсия ЕГЭ по математике 2026: что нового и как готовиться",
       "purpose": "Разбор демоверсии ФИПИ 2026, структура заданий, изменения, ссылки на официальный документ. Сезонная (обновлять каждый год). Article Schema.",
       "anti_cannibalization_note": "Отдельная статья. /blog/struktura-ege-po-matematike даёт общую структуру вне привязки к году.",
-      "wordstat_files": ["c09-06-demoversiya-ege-matematika-2026.md"]
+      "wordstat_files": [
+        "c09-06-demoversiya-ege-matematika-2026.md"
+      ]
     },
     {
       "url": "/blog/shkala-ballov-ege-matematika",
@@ -1116,7 +1619,9 @@
       "h1_draft": "Шкала перевода баллов ЕГЭ по математике: первичные и вторичные",
       "purpose": "Таблица перевода первичных в тестовые баллы. Механизм. Article Schema.",
       "anti_cannibalization_note": "Не пересекается с 'сколько баллов нужно' (там про цели, здесь про механизм).",
-      "wordstat_files": ["c09-04-shkala-ballov-ege-matematika.md"]
+      "wordstat_files": [
+        "c09-04-shkala-ballov-ege-matematika.md"
+      ]
     },
     {
       "url": "/blog/minimalnyy-ball-ege-po-matematike",
@@ -1134,7 +1639,9 @@
       "h1_draft": "Минимальный балл ЕГЭ по математике для аттестата и для вузов",
       "purpose": "Минимум для аттестата, минимум для подачи в вузы по профилю, риски пересдачи. Article Schema.",
       "anti_cannibalization_note": "Уже статья.",
-      "wordstat_files": ["c09-05-minimalnyy-ball-ege-po-matematike.md"]
+      "wordstat_files": [
+        "c09-05-minimalnyy-ball-ege-po-matematike.md"
+      ]
     },
     {
       "url": "/blog/vtoraya-chast-ege-po-matematike",
@@ -1152,7 +1659,9 @@
       "h1_draft": "Вторая часть ЕГЭ по математике: стратегия и порядок решения",
       "purpose": "Не разбор задач, а текстовая стратегия: с чего начинать, сколько времени, как набирать частичные баллы, что оформлять. Article Schema.",
       "anti_cannibalization_note": "Отличается от хаба /ege/zadaniya (хаб = индекс) и от разборов конкретных задач (разбор = техника одной задачи). Здесь стратегия.",
-      "wordstat_files": ["c10-10-vtoraya-chast-ege-po-matematike.md"]
+      "wordstat_files": [
+        "c10-10-vtoraya-chast-ege-po-matematike.md"
+      ]
     },
     {
       "url": "/blog/profilnaya-matematika-ege-s-nulya",
@@ -1170,7 +1679,9 @@
       "h1_draft": "Профильная математика ЕГЭ с нуля: реально ли подготовиться за год",
       "purpose": "Как подходить, если стартуете с минимальной базы. Реалистичные ожидания. Article Schema.",
       "anti_cannibalization_note": "Не пересекается с /blog/plan-podgotovki (там общий план для всех уровней).",
-      "wordstat_files": ["c00-01-profilnaya-matematika-ege-s-nulya.md"]
+      "wordstat_files": [
+        "c00-01-profilnaya-matematika-ege-s-nulya.md"
+      ]
     },
     {
       "url": "/blog/plan-podgotovki-k-ege-po-matematike",
@@ -1188,7 +1699,9 @@
       "h1_draft": "План подготовки к ЕГЭ по математике на учебный год",
       "purpose": "Помесячный план сентябрь-май с приоритетами по темам. Article Schema.",
       "anti_cannibalization_note": "От 'с нуля' отличается тем, что здесь общий план, не привязка к стартовому уровню.",
-      "wordstat_files": ["c09-02-plan-podgotovki-k-ege-po-matematike.md"]
+      "wordstat_files": [
+        "c09-02-plan-podgotovki-k-ege-po-matematike.md"
+      ]
     },
     {
       "url": "/blog/kak-podgotovitsya-k-ege-po-matematike",
@@ -1206,7 +1719,9 @@
       "h1_draft": "Как подготовиться к ЕГЭ по математике: 4 варианта и что выбрать",
       "purpose": "Обзор: самостоятельно, школа, онлайн-школа, репетитор. Плюсы/минусы. Article Schema.",
       "anti_cannibalization_note": "Не план подготовки (там календарь), не 'школа vs репетитор' (там бинарное сравнение). Здесь обзор всех вариантов.",
-      "wordstat_files": ["c09-01-kak-podgotovitsya-k-ege-po-matematike.md"]
+      "wordstat_files": [
+        "c09-01-kak-podgotovitsya-k-ege-po-matematike.md"
+      ]
     },
     {
       "url": "/blog/struktura-ege-po-matematike",
@@ -1224,7 +1739,9 @@
       "h1_draft": "Структура ЕГЭ по математике: профиль и база, разница и состав",
       "purpose": "Состав КИМ, сравнение профиль/база, время, что разрешено. Article Schema.",
       "anti_cannibalization_note": "Отличается от демоверсии (та сезонная, эта вечнозелёная).",
-      "wordstat_files": ["c09-03-struktura-ege-po-matematike.md"]
+      "wordstat_files": [
+        "c09-03-struktura-ege-po-matematike.md"
+      ]
     },
     {
       "url": "/blog/rebenok-ne-ponimaet-matematiku",
@@ -1242,7 +1759,9 @@
       "h1_draft": "Если ребёнок не понимает математику: что делать родителю",
       "purpose": "Причины, диагностика пробелов, варианты помощи. Без продажи в лоб. Article Schema.",
       "anti_cannibalization_note": "Эмоциональный/психологический угол, не дублирует план подготовки.",
-      "wordstat_files": ["c09-07-rebenok-ne-ponimaet-matematiku.md"]
+      "wordstat_files": [
+        "c09-07-rebenok-ne-ponimaet-matematiku.md"
+      ]
     },
     {
       "url": "/blog/onlayn-shkola-ili-repetitor",
@@ -1260,7 +1779,9 @@
       "h1_draft": "Онлайн-школа или репетитор: что выбрать для подготовки к ЕГЭ",
       "purpose": "Сравнение форматов по 5-7 критериям. Без агрессивной продажи. Article Schema.",
       "anti_cannibalization_note": "Бинарное сравнение vs /blog/kak-podgotovitsya (там обзор всех путей).",
-      "wordstat_files": ["c08-02-onlayn-shkola-ili-repetitor.md"]
+      "wordstat_files": [
+        "c08-02-onlayn-shkola-ili-repetitor.md"
+      ]
     },
     {
       "url": "/blog/kriterii-otsenki-ege-po-matematike",
@@ -1278,9 +1799,10 @@
       "h1_draft": "Критерии оценки ЕГЭ по математике: за что снимают баллы",
       "purpose": "Как эксперт проверяет вторую часть, типичные потери баллов, требования к оформлению. От первого лица Артёма как эксперта ЕГЭ. Article Schema.",
       "anti_cannibalization_note": "Не пересекается с разборами задач (там решения, здесь проверка).",
-      "wordstat_files": ["c10-11-kriterii-otsenki-ege-po-matematike.md"]
+      "wordstat_files": [
+        "c10-11-kriterii-otsenki-ege-po-matematike.md"
+      ]
     },
-
     {
       "url": "/ege/zadaniya-baza/19",
       "stage": 6,
@@ -1297,7 +1819,9 @@
       "h1_draft": "Задание №19 ЕГЭ базовая математика: разбор и решение",
       "purpose": "Разбор задачи №19 базового ЕГЭ. HowTo Schema.",
       "anti_cannibalization_note": "Отдельный экзамен от /ege/zadaniya/19.",
-      "wordstat_files": ["c11-01-zadanie-19-ege-matematika-baza.md"]
+      "wordstat_files": [
+        "c11-01-zadanie-19-ege-matematika-baza.md"
+      ]
     },
     {
       "url": "/ege/zadaniya-baza/20",
@@ -1315,7 +1839,9 @@
       "h1_draft": "Задание №20 ЕГЭ базовая математика: разбор и решение",
       "purpose": "Разбор задачи №20 базового ЕГЭ. HowTo Schema. Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "Уникальный номер задания базы.",
-      "wordstat_files": ["c11-03-20-zadanie-ege-matematika-baza.md"]
+      "wordstat_files": [
+        "c11-03-20-zadanie-ege-matematika-baza.md"
+      ]
     },
     {
       "url": "/ege/zadaniya-baza/21",
@@ -1335,7 +1861,9 @@
       "h1_draft": "Задание №21 ЕГЭ базовая математика: разбор и решение",
       "purpose": "Разбор задачи №21 базового ЕГЭ. HowTo Schema. Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "Уникальный номер задания базы. Общий хвост 'все 21 задания' ловит хаб /ege/zadaniya-baza, а не эта страница.",
-      "wordstat_files": ["c11-04-21-zadanie-ege-matematika-baza.md"]
+      "wordstat_files": [
+        "c11-04-21-zadanie-ege-matematika-baza.md"
+      ]
     },
     {
       "url": "/blog/podgotovka-k-ege-s-10-klassa",
@@ -1353,7 +1881,9 @@
       "h1_draft": "Подготовка к ЕГЭ по математике с 10 класса: план на два года",
       "purpose": "Информационная статья: как организовать двухлетнюю подготовку, помесячный план, типичные ошибки родителей, когда начинать репетитора. Article Schema. Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "Блог-статья vs /ege/10-klass (продуктовая класс-страница): здесь информац интент про план, там - коммерч про услугу для 10-классников. Главные ключи разные: 'подготовка к егэ с 10 класса' vs 'репетитор по математике 10 класс'.",
-      "wordstat_files": ["c09-08-podgotovka-k-ege-s-10-klassa.md"]
+      "wordstat_files": [
+        "c09-08-podgotovka-k-ege-s-10-klassa.md"
+      ]
     },
     {
       "url": "/ege/9-klass",
@@ -1371,7 +1901,9 @@
       "h1_draft": "Репетитор по математике для 9 класса: подготовка к ОГЭ",
       "purpose": "Класс-страница для родителей 9-классников: что именно делаем с детьми этого возраста, когда начинать, как готовимся к ОГЭ за год. Ссылается на основной продукт /oge. Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "/oge - продуктовый лендинг услуги ОГЭ; /ege/9-klass - фокус на возраст и когда начинать. Главные ключи: 'математик подготовка к огэ' vs 'репетитор по математике 9 класс'.",
-      "wordstat_files": ["c13-01-repetitor-po-matematike-9-klass.md"]
+      "wordstat_files": [
+        "c13-01-repetitor-po-matematike-9-klass.md"
+      ]
     },
     {
       "url": "/ege/10-klass",
@@ -1391,7 +1923,10 @@
       "h1_draft": "Репетитор по математике для 10 класса онлайн",
       "purpose": "Класс-страница для родителей 10-классников: программа двухлетней подготовки к ЕГЭ, что делать в первый год, как не упустить базу. Ссылается на продуктовый лендинг /ege/profil (или /ege/baza). Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "/ege/profil - продуктовый лендинг ЕГЭ-профиль; /ege/10-klass - фокус на возраст и старт подготовки. Главные ключи: 'профильная математика егэ' vs 'математика 10 класс онлайн'. От /blog/podgotovka-k-ege-s-10-klassa отличается коммерч интентом (там - план/советы, здесь - услуга).",
-      "wordstat_files": ["c13-02-matematika-10-klass-onlayn.md", "c13-05-repetitor-po-matematike-10-klass.md"]
+      "wordstat_files": [
+        "c13-02-matematika-10-klass-onlayn.md",
+        "c13-05-repetitor-po-matematike-10-klass.md"
+      ]
     },
     {
       "url": "/ege/11-klass",
@@ -1411,10 +1946,12 @@
       "h1_draft": "Репетитор по математике для 11 класса онлайн",
       "purpose": "Класс-страница для родителей 11-классников: интенсивная подготовка за год до экзамена, что успеть, программа сжатой подготовки. Ссылается на /ege/profil и /ege/baza. Добавлено по партии 2 Wordstat.",
       "anti_cannibalization_note": "/ege/profil - продуктовый лендинг ЕГЭ; /ege/11-klass - фокус на возраст и интенсивный график. Главные ключи: 'профильная математика егэ' vs 'онлайн математика 11 класс'.",
-      "wordstat_files": ["c13-03-onlayn-matematika-11-klass.md", "c13-04-repetitor-po-matematike-11-klass.md"]
+      "wordstat_files": [
+        "c13-03-onlayn-matematika-11-klass.md",
+        "c13-04-repetitor-po-matematike-11-klass.md"
+      ]
     }
   ],
-
   "deferred_pages": {
     "_comment": "Страницы, которые НЕ делаем в первой волне. Обновлено после партии 2 Wordstat (2026-06-20): теперь deferred - это в основном 'клиент пропустил во второй партии = частоты слишком малы, не делаем'. Если когда-то Search Console / Вебмастер покажет интерес - возвращаемся.",
     "by_classes": [
@@ -1453,7 +1990,6 @@
       "/onlayn (каннибализация с главной - не делаем)"
     ]
   },
-
   "summary": {
     "first_wave_total": 73,
     "stage_4_supporting_pages": 11,

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Manrope, Inter } from "next/font/google";
 import "./globals.css";
 import siteConfig from "@/config/site.config.json";
+import SectionAnimator from "@/components/ui/SectionAnimator";
 
 const manrope = Manrope({
   variable: "--font-heading",
@@ -21,9 +22,9 @@ const inter = Inter({
 
 const personName = siteConfig.brand.person_name_short;
 const siteUrl = siteConfig.brand.site_url;
-const defaultTitle = `Репетитор по математике онлайн - ЕГЭ, ОГЭ | ${personName}`;
+const defaultTitle = `Репетитор по математике онлайн: подготовка к ЕГЭ | ${personName}`;
 const defaultDescription =
-  "Онлайн-репетитор по математике. Подготовка к ЕГЭ профиль и база, ОГЭ. Действующий эксперт ЕГЭ, призёр Всероссийской олимпиады. Мини-группы и индивидуально.";
+  "Онлайн-репетитор по математике. Подготовка к ЕГЭ профиль и база. Действующий эксперт ЕГЭ, призёр Всероссийской олимпиады. Мини-группы и индивидуально.";
 
 const yandexToken = siteConfig.search_engines.yandex_verification;
 const googleToken = siteConfig.search_engines.google_verification;
@@ -83,6 +84,7 @@ export default function RootLayout({
         >
           Перейти к содержимому
         </a>
+        <SectionAnimator />
         {children}
       </body>
     </html>
